@@ -1,0 +1,163 @@
+/* Header selections below the unchanged logo/VM GUIDE block. Preserve the old row's geometry. */
+.brand-row{border-bottom-color:transparent}
+.header-selections{display:flex;align-items:center;gap:12px;min-width:0;margin-top:-12px;padding:0 0 22px;border-bottom:1px solid var(--line)}
+.header-selections .season-control{position:static;left:auto;bottom:auto;flex:0 0 136px;width:136px;height:24px}
+.header-selections .edition-tabs{position:static;left:auto;bottom:auto;flex:0 1 auto;min-width:0;width:max-content;max-width:none;height:24px;min-height:24px;padding:0;gap:4px}
+/* Independent month tables in a reusable two-column grid. */
+#schedule-content .schedule-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;width:100%;max-width:1200px;align-items:start;margin-inline:auto}
+#schedule-content .calendar-month{min-width:0;margin:0}
+#schedule-content .schedule-notes{grid-column:1 / -1;margin-top:0}
+@media(min-width:901px){
+ #schedule-content .calendar-heading{margin-bottom:14px}
+ #schedule-content .month-title{font-size:22px}
+ #schedule-content .calendar th{font-size:12px;padding:10px 4px}
+ #schedule-content .calendar td{height:76px;padding:8px 5px}
+ #schedule-content .calendar-day{font-size:14px;margin-bottom:6px}
+ #schedule-content .calendar-event{font-size:11.5px;line-height:1.45}
+}
+#promotion-content .promotion-layout{grid-template-columns:minmax(0,410px) minmax(0,1fr);max-width:1000px;gap:clamp(28px,5vw,72px);align-items:center}
+#promotion-content .promotion-layout>.photo-card{width:100%;max-width:410px;margin:0 auto;min-width:0}
+#promotion-content .photo-button{aspect-ratio:var(--photo-ratio);max-height:none}
+#promotion-content .promotion-copy{min-width:0;align-self:center}
+@media(max-width:900px){#schedule-content .schedule-board{grid-template-columns:minmax(0,1fr);max-width:680px}}
+@media(max-width:760px){#promotion-content .promotion-layout{grid-template-columns:minmax(0,1fr);gap:24px}#promotion-content .promotion-layout>.photo-card{max-width:410px}}
+
+/* Requested final compact header adjustments only. */
+.header-selections{gap:9px}
+.header-selections .season-control{flex-basis:106px;width:106px}
+.header-selections .season-control select{width:106px;padding:2px 24px 2px 8px;background-position:right 16px center}
+.category-nav .category-links{padding-top:13px;padding-bottom:13px}
+
+/* SCHEDULE only: 2026-11-27 red/blue compact calendar revision. */
+#schedule-content{--share-ink:#b62236;--share-fill:#fff0f3;--upload-ink:#2464ad;--upload-fill:#edf6ff;padding-top:8px;padding-bottom:8px}
+#schedule-content .schedule-board{row-gap:10px;column-gap:24px}
+#schedule-content .calendar td{position:relative}
+#schedule-content .calendar .event-symbol{position:absolute;top:4px;right:5px;display:block;font-size:10px;line-height:12px;margin:0;width:12px;text-align:center;pointer-events:none}
+#schedule-content .calendar .current-share>.event-symbol{color:var(--share-ink)}
+#schedule-content .calendar .current-upload>.event-symbol{color:var(--upload-ink)}
+#schedule-content .calendar td.current-share.current-upload>.event-symbol.upload-symbol{right:19px}
+#schedule-content .calendar-day{padding-right:17px}
+#schedule-content .schedule-notes{font-size:12px;line-height:1.5;margin-top:0;white-space:normal}
+#schedule-content .schedule-notes p{margin:0}
+@media(min-width:901px){
+ body:has(#guide[data-category="schedule"]) .guide-tools{padding-top:8px;padding-bottom:0}
+ #schedule-content .calendar-heading{margin-bottom:8px}
+ #schedule-content .calendar th{padding:6px 4px;font-size:11.5px;line-height:1.2}
+ #schedule-content .calendar td{height:clamp(46px,calc((100dvh - var(--header-height) - 300px) / var(--calendar-week-count,5)),60px);padding:2px 5px}
+ #schedule-content .calendar-day{margin-bottom:1px}
+ #schedule-content .calendar-event{font-size:10.5px;line-height:1.15}
+ #schedule-content .calendar-holiday,#schedule-content .calendar-other{font-size:10.5px;line-height:1.15;margin-bottom:0}
+}
+@media(max-width:900px){#schedule-content .calendar-event{font-size:10.5px;line-height:1.45}}
+@media(max-width:600px){#schedule-content .calendar-event{font-size:9.5px}#schedule-content .calendar-holiday,#schedule-content .calendar-other{font-size:9.5px}}
+
+/* Supplied OCT.02 MNQ references: keep HTML SKUs readable after whole-scene fitting. */
+#guide[data-edition="2026-11-2"] .mnq-layout .scene-code{font-size:calc(11px / var(--mnq-scale,1));line-height:1.3}
+
+/* Exact supplied content and the fixed OCT.01 MNQ template. */
+#schedule-content .schedule-notes-verbatim{white-space:pre-wrap}
+.promotion-verbatim{white-space:pre-wrap;font-size:14px;line-height:1.8}
+.key-notes-original>.photo-card{max-width:927px;width:100%;margin:0 auto}
+.key-notes-original .photo-media{border:0;border-radius:0;background:transparent;max-height:none}
+.mnq-composite .photo-media{border:0;border-radius:0;background:white;overflow:visible;max-height:none}
+.composite-codes{position:absolute;inset:0;pointer-events:none}
+#guide[data-edition="2026-11-2"] .mnq-composite .composite-sku{position:absolute;transform:translateX(-50%);margin:0;padding:1px 3px;border-radius:2px;background:#ffffffed;white-space:nowrap;font-family:Instrument,Pretendard,sans-serif;font-size:clamp(10px,.9vw,12px);line-height:1.3;color:#222;text-align:center;font-weight:500}
+@media(max-width:760px){#guide[data-edition="2026-11-2"] .mnq-composite .composite-sku{font-size:12px}}
+@media(max-width:600px){#guide[data-edition="2026-11-2"] .mnq-composite .composite-sku{font-size:10px}}
+
+.key-notes-original .photo-media::after,.mnq-composite .photo-media::after{display:none}
+
+#guide[data-edition="2026-11-2"] .mnq-composite .composite-sku{margin:3px 0 0}
+
+/* OCT.02 only: replace flattened content while retaining the approved fixed viewports. */
+#guide[data-edition="2026-11-2"] .key-notes-html{position:relative;width:100%;max-width:927px;margin-inline:auto;overflow:visible}
+#guide[data-edition="2026-11-2"] .key-notes-html-canvas{position:relative;transform-origin:top left;font-family:Pretendard,sans-serif}
+#guide[data-edition="2026-11-2"] .key-notes-textbox{position:absolute;box-sizing:border-box;text-align:center;background:white}
+#guide[data-edition="2026-11-2"] .key-notes-line{margin:0;padding:0;white-space:pre-wrap;overflow-wrap:normal;font-family:Pretendard,sans-serif;font-weight:400}
+#guide[data-edition="2026-11-2"] .key-notes-line a{text-decoration:underline}
+#guide[data-edition="2026-11-2"] .mnq-native-panel{position:relative;width:100%;isolation:isolate;background:white;container-type:inline-size}
+#guide[data-edition="2026-11-2"] .mnq-native-product{position:absolute;min-width:0}
+#guide[data-edition="2026-11-2"] .mnq-native-panel .composite-codes{z-index:50}
+#guide[data-edition="2026-11-2"] .mnq-native-heading{position:absolute;margin:0;display:flex;align-items:center;background:transparent;color:#a6a6a6;font:400 2.600473cqw/1.2 Pretendard,sans-serif;padding-left:1.702128%;white-space:nowrap;box-sizing:border-box}
+#guide[data-edition="2026-11-2"] .mnq-native-divider{position:absolute;height:0;border-top:1px solid #d9d9d9}
+
+/* All OCT.02 mannequin bottoms: transparent source alpha must not sit on a white tile. */
+#guide[data-edition="2026-11-2"] .mnq-native-panel .mnq-bottom-product .photo-media,
+#guide[data-edition="2026-11-2"] .mnq-native-panel .mnq-bottom-product .photo-open{background:transparent}
+
+.promotion-multi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}.promotion-pop{min-width:0}.promotion-pop .promotion-verbatim{white-space:pre-wrap;margin-top:18px}@media(max-width:760px){.promotion-multi{grid-template-columns:1fr}.promotion-pop{width:min(100%,420px)}}
+
+.key-item-collection{display:grid;gap:20px;padding-top:20px}
+.key-item-collection>.key-item-comment{padding-top:0}
+.key-item-collection>.key-item-paired-group{border:1px dashed #d7d7d3;border-radius:0;padding:16px 12px;min-width:0}
+.key-item-paired-group>.subsection-title{margin:0 0 14px}
+.key-item-paired-layout{display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:16px;align-items:start}
+.key-item-paired-layout.key-item-one-sided{grid-template-columns:minmax(0,1fr)}
+.key-item-paired-products{display:grid;gap:14px;min-width:0}
+.key-item-sku-images{display:grid;grid-template-columns:repeat(var(--sku-count),minmax(0,165px));gap:4px;justify-content:center;align-items:start}
+.key-item-sku-images>.photo-card{width:100%;margin:0;min-width:0}
+.key-item-paired-products .photo-media{border:0;background:#fff}
+.key-item-paired-products .product-code{margin:5px 0 0;font-size:13px}
+.key-item-paired-examples>.content-block{padding:0;border:0}
+.key-item-paired-examples>.content-block+.content-block{margin-top:12px}
+.key-item-paired-examples .photo-gallery{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:8px}
+.key-item-paired-examples .photo-card{width:100%;min-width:0;margin:0}
+.key-item-paired-examples .photo-media{aspect-ratio:var(--photo-ratio,1);height:auto;max-height:360px}
+@media(max-width:650px){.key-item-paired-layout{grid-template-columns:minmax(0,1fr);gap:12px}}
+
+.search-box{display:none!important}.vp-ai-notice{text-align:right;color:#999;font-size:12px;margin:0 0 14px}.free-panorama .photo-card{min-width:0}
+
+/* NOV.01 display refinements only; no saved image or layout data changes. */
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-layout-root{display:flow-root}
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-ai-notice{text-align:left;color:#999;font-size:12px;margin:0 0 16px;padding-top:8px}
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-collection{width:100%;max-width:1280px;padding-top:0}
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-table{padding-inline:12px}
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-scene-stage{position:relative;width:100%;margin:0 0 12px}
+#guide[data-edition="2026-11-2"][data-category="vp"] .vp-scene-stage>.product-scene{position:absolute;left:0;bottom:0;width:100%;max-width:none;margin:0}
+#guide[data-edition="2026-11-2"][data-category="promotion"] .promotion-multi{max-width:1008px;margin-inline:0;justify-content:start}
+#guide[data-edition="2026-11-2"][data-category="promotion"] .promotion-pop{--pop-height:clamp(220px,calc(100dvh - var(--header-height) - 240px),360px)}
+#guide[data-edition="2026-11-2"][data-category="promotion"] .promotion-pop .photo-media{width:min(100%,calc(var(--photo-ratio,1) * var(--pop-height)));height:auto;aspect-ratio:var(--photo-ratio,1);max-height:var(--pop-height);margin:0}
+#guide[data-edition="2026-11-2"][data-category="promotion"] .promotion-verbatim{margin-top:14px}
+body:has(#guide[data-edition="2026-11-2"][data-category="schedule"]) .guide-tools{padding-top:27px}
+@media(max-width:760px){
+ #guide[data-edition="2026-11-2"][data-category="promotion"] .promotion-multi{max-width:320px}
+ #guide[data-edition="2026-11-2"][data-category="vp"] .vp-table{padding-inline:0}
+ #guide[data-edition="2026-11-2"][data-category="vp"] .vp-scene-stage{aspect-ratio:auto!important}
+ #guide[data-edition="2026-11-2"][data-category="vp"] .vp-scene-stage>.product-scene{position:relative}
+}
+@media(max-width:600px){body:has(#guide[data-edition="2026-11-2"][data-category="schedule"]) .guide-tools{padding-top:22px}}
+
+/* Caption remains part of the numbered marker, never baked into the photo. */
+#guide[data-edition="2026-11-2"] .marker-caption{position:absolute;top:35px;left:50%;transform:translateX(-50%);color:#fff;background:transparent;border:0;padding:0;margin:0;font-family:inherit;font-size:11px;font-weight:400;line-height:14px;text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.85);white-space:pre-wrap;overflow-wrap:anywhere;display:block;pointer-events:none}
+
+/* Shared ITEM readability, preserving source order and image proportions. */
+#guide[data-edition="2026-11-2"] .used-products{grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:10px 14px;align-items:start}
+#guide[data-edition="2026-11-2"] .used-product{gap:7px;align-items:center}
+#guide[data-edition="2026-11-2"] .used-product-image{width:52px;height:52px;flex:0 0 52px}
+#guide[data-edition="2026-11-2"] .used-product-image img{object-fit:contain}
+#guide[data-edition="2026-11-2"] .used-product-copy{gap:2px;font-size:13px;line-height:1.4}
+#guide[data-edition="2026-11-2"] .used-product-code{font-size:14px}
+#guide[data-edition="2026-11-2"] .used-products-title{margin-bottom:8px}
+
+#guide[data-edition="2026-11-2"] :is(.vp-ai-notice,.category-ai-notice){text-align:left;color:#999;font-size:12px;font-weight:400;line-height:normal;margin:0 0 16px;padding-top:8px}
+
+#guide[data-edition="2026-11-2"] .rich-document,#guide[data-edition="2026-11-2"] .rich-document *{font-family:VMNotesPretendard,Pretendard,sans-serif}
+#guide[data-edition="2026-11-2"] .rich-document{width:100%;min-width:0;height:auto;max-height:none;border:0;overflow-wrap:anywhere;box-sizing:border-box}
+#guide[data-edition="2026-11-2"] .rich-text-block{border:0;height:auto;max-height:none;margin:0 0 16px;padding:0}
+#guide[data-edition="2026-11-2"] .rich-text-block:last-child{margin-bottom:0}
+#guide[data-edition="2026-11-2"] .rich-text-line{white-space:pre-wrap;max-width:100%}
+#guide[data-edition="2026-11-2"] .schedule-notes{height:auto;max-height:none}
+
+@font-face{font-family:VMNotesPretendard;src:url('../../fonts/Pretendard-Regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:VMNotesPretendard;src:url('../../fonts/Pretendard-Medium.otf') format('opentype');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:VMNotesPretendard;src:url('./fonts/Pretendard-Bold.otf') format('opentype');font-weight:600 900;font-style:normal;font-display:swap}
+#guide[data-edition="2026-11-2"] .rich-document{font-weight:400}
+#guide[data-edition="2026-11-2"] .schedule-notes,#guide[data-edition="2026-11-2"] .schedule-notes *{font-family:VMNotesPretendard,Pretendard,sans-serif}
+
+.vm-status-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.vm-status-nav a{color:#333;text-decoration:none;font-size:13px;font-weight:600;padding:6px 10px;border-radius:4px}.vm-status-nav a:hover,.vm-status-nav a[aria-current=page]{background:#efefed;color:#171717}
+
+#site-header .vm-status-nav,#site-header .vmd-site-nav{margin-bottom:0;padding-bottom:0}#site-header .vm-status-nav+.header-selections,#site-header .vmd-site-nav+.header-selections{margin-top:12px}
+
+/* New editions only: keep the established 480px single-photo size; do not apply the extra 420px height cap. */
+#guide[data-edition="2026-11-2"]:is([data-category="unisex"],[data-category="woman"],[data-category="bag"],[data-category="acc"],[data-category="headwear"]) .auto-photo-gallery > .single-photo-row:only-child{width:min(100%,480px)}
+@media(max-width:600px){#guide[data-edition="2026-11-2"]:is([data-category="unisex"],[data-category="woman"],[data-category="bag"],[data-category="acc"],[data-category="headwear"]) .auto-photo-gallery > .single-photo-row:only-child{width:100%}}

@@ -1,0 +1,5553 @@
+{
+  "schemaVersion": 2,
+  "edition": {
+    "id": "2026-11-2",
+    "season": "2026 AW",
+    "label": "NOV. 02",
+    "revision": "NOV. 02"
+  },
+  "categories": [
+    {
+      "id": "key-notes",
+      "label": "KEY NOTES"
+    },
+    {
+      "id": "schedule",
+      "label": "SCHEDULE"
+    },
+    {
+      "id": "promotion",
+      "label": "PROMOTION"
+    },
+    {
+      "id": "key-item",
+      "label": "KEY ITEM"
+    },
+    {
+      "id": "panorama",
+      "label": "PANORAMA"
+    },
+    {
+      "id": "vp",
+      "label": "VP"
+    },
+    {
+      "id": "mnq",
+      "label": "MNQ"
+    },
+    {
+      "id": "unisex",
+      "label": "UNISEX"
+    },
+    {
+      "id": "woman",
+      "label": "WOMAN'S"
+    },
+    {
+      "id": "bag",
+      "label": "BAG"
+    },
+    {
+      "id": "acc",
+      "label": "ACC"
+    },
+    {
+      "id": "headwear",
+      "label": "HEADWEAR"
+    }
+  ],
+  "photos": {
+    "s10-pic-28": {
+      "id": "s10-pic-28",
+      "frame": {
+        "x": 5.507896,
+        "y": 4.519196,
+        "width": 2.243863,
+        "height": 1.272162,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 6,
+      "asset": "assets/media/image20.png",
+      "alt": "그림 27",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-30": {
+      "id": "s10-pic-30",
+      "frame": {
+        "x": 4.754158,
+        "y": 2.348948,
+        "width": 3.663059,
+        "height": 1.189055,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 7,
+      "asset": "assets/media/image21.png",
+      "alt": "그림 29",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-32": {
+      "id": "s10-pic-32",
+      "frame": {
+        "x": 4.693426,
+        "y": 3.407315,
+        "width": 3.784521,
+        "height": 1.17627,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 8,
+      "asset": "assets/media/image22.png",
+      "alt": "그림 31",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-35": {
+      "id": "s10-pic-35",
+      "frame": {
+        "x": 1.331616,
+        "y": 2.348948,
+        "width": 2.237471,
+        "height": 1.195449,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 9,
+      "asset": "assets/media/image23.png",
+      "alt": "그림 34",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-37": {
+      "id": "s10-pic-37",
+      "frame": {
+        "x": 1.267416,
+        "y": 4.864406,
+        "width": 2.46761,
+        "height": 0.926952,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 10,
+      "asset": "assets/media/image24.png",
+      "alt": "그림 36",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-39": {
+      "id": "s10-pic-39",
+      "frame": {
+        "x": 1.283398,
+        "y": 3.629052,
+        "width": 2.435647,
+        "height": 1.150699,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 11,
+      "asset": "assets/media/image25.png",
+      "alt": "그림 38",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-42": {
+      "id": "s10-pic-42",
+      "frame": {
+        "x": 9.506399,
+        "y": 2.889693,
+        "width": 2.499574,
+        "height": 0.978094,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 12,
+      "asset": "assets/media/image26.png",
+      "alt": "그림 41",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s10-pic-44": {
+      "id": "s10-pic-44",
+      "frame": {
+        "x": 9.484024,
+        "y": 3.91745,
+        "width": 2.544323,
+        "height": 1.29134,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 13,
+      "asset": "assets/media/image27.png",
+      "alt": "그림 43",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s11-pic-18": {
+      "id": "s11-pic-18",
+      "frame": {
+        "x": 9.053368,
+        "y": 2.16443,
+        "width": 3.812404,
+        "height": 4.271654,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 8,
+      "asset": "assets/media/image28.png",
+      "alt": "그림 17",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s11-pic-22": {
+      "id": "s11-pic-22",
+      "frame": {
+        "x": 0.374886,
+        "y": 2.16443,
+        "width": 3.953184,
+        "height": 4.271654,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 9,
+      "asset": "assets/media/image29.png",
+      "alt": "그림 21",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s11-pic-24": {
+      "id": "s11-pic-24",
+      "frame": {
+        "x": 4.767218,
+        "y": 2.16443,
+        "width": 3.870921,
+        "height": 4.271654,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 10,
+      "asset": "assets/media/image30.png",
+      "alt": "그림 23",
+      "crop": {
+        "l": 0.23482,
+        "t": 0.0,
+        "r": 0.05295,
+        "b": 0.0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s12-pic-11": {
+      "id": "s12-pic-11",
+      "frame": {
+        "x": 9.252419,
+        "y": 2.285433,
+        "width": 3.889592,
+        "height": 4.269683,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 7,
+      "asset": "assets/media/image31.png",
+      "alt": "그림 10",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s12-pic-12": {
+      "id": "s12-pic-12",
+      "frame": {
+        "x": 0.120488,
+        "y": 2.278794,
+        "width": 4.141771,
+        "height": 4.27632,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 15,
+      "asset": "assets/media/image34.png",
+      "alt": "그림 11",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s12-pic-18": {
+      "id": "s12-pic-18",
+      "frame": {
+        "x": 4.604786,
+        "y": 2.285433,
+        "width": 4.269681,
+        "height": 4.269681,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 9,
+      "asset": "assets/media/image32.png",
+      "alt": "그림 17",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s13-pic-10": {
+      "id": "s13-pic-10",
+      "frame": {
+        "x": 0.364283,
+        "y": 2.819758,
+        "width": 2.53591,
+        "height": 3.381212,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 10,
+      "asset": "assets/media/image37.png",
+      "alt": "그림 9",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s13-pic-12": {
+      "id": "s13-pic-12",
+      "frame": {
+        "x": 8.638377,
+        "y": 2.821305,
+        "width": 4.350017,
+        "height": 3.378248,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 1,
+      "asset": "assets/media/image35.png",
+      "alt": "그림 11",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s13-pic-14": {
+      "id": "s13-pic-14",
+      "frame": {
+        "x": 3.213391,
+        "y": 2.818341,
+        "width": 5.102999,
+        "height": 3.381215,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 2,
+      "asset": "assets/media/image36.png",
+      "alt": "그림 13",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "2026-11-1-pop-980a195121d7ce6e": {
+      "id": "2026-11-1-pop-980a195121d7ce6e",
+      "asset": "assets/editions/2026-11-1/pop/980a195121d7ce6e.png",
+      "alt": "pop",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7066795740561471,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 730,
+        "height": 1033
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-250fd88e8342ef6f": {
+      "id": "2026-11-2-product-250fd88e8342ef6f",
+      "asset": "assets/editions/2026-11-2/product/250fd88e8342ef6f.png",
+      "alt": "1820",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-23acc5f31ebf0e1f": {
+      "id": "2026-11-2-product-23acc5f31ebf0e1f",
+      "asset": "assets/editions/2026-11-2/product/23acc5f31ebf0e1f.png",
+      "alt": "3552",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-9de5cbe94153359b": {
+      "id": "2026-11-2-product-9de5cbe94153359b",
+      "asset": "assets/editions/2026-11-2/product/9de5cbe94153359b.png",
+      "alt": "4035",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo",
+      "backgroundReview": true
+    },
+    "2026-11-2-product-3fd770ea34664ed9": {
+      "id": "2026-11-2-product-3fd770ea34664ed9",
+      "asset": "assets/editions/2026-11-2/product/3fd770ea34664ed9.png",
+      "alt": "4584",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-bf5464f19d7365bb": {
+      "id": "2026-11-2-product-bf5464f19d7365bb",
+      "asset": "assets/editions/2026-11-2/product/bf5464f19d7365bb.png",
+      "alt": "9592",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-debb070f9301187f": {
+      "id": "2026-11-2-product-debb070f9301187f",
+      "asset": "assets/editions/2026-11-2/product/debb070f9301187f.png",
+      "alt": "1820",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-21bbe626d9622bd1": {
+      "id": "2026-11-2-product-21bbe626d9622bd1",
+      "asset": "assets/editions/2026-11-2/product/21bbe626d9622bd1.png",
+      "alt": "4577",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-5e5f33521eb58767": {
+      "id": "2026-11-2-product-5e5f33521eb58767",
+      "asset": "assets/editions/2026-11-2/product/5e5f33521eb58767.png",
+      "alt": "8129",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-c1fa8580ab32d4fe": {
+      "id": "2026-11-2-product-c1fa8580ab32d4fe",
+      "asset": "assets/editions/2026-11-2/product/c1fa8580ab32d4fe.png",
+      "alt": "9589",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-1baef3d32abb8a52": {
+      "id": "2026-11-2-product-1baef3d32abb8a52",
+      "asset": "assets/editions/2026-11-2/product/1baef3d32abb8a52.png",
+      "alt": "4036",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-686b3c43ce2c95d3": {
+      "id": "2026-11-2-product-686b3c43ce2c95d3",
+      "asset": "assets/editions/2026-11-2/product/686b3c43ce2c95d3.png",
+      "alt": "3412",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-6a8f36ae40bc8caf": {
+      "id": "2026-11-2-product-6a8f36ae40bc8caf",
+      "asset": "assets/editions/2026-11-2/product/6a8f36ae40bc8caf.png",
+      "alt": "3549",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-dabac9584500be0c": {
+      "id": "2026-11-2-product-dabac9584500be0c",
+      "asset": "assets/editions/2026-11-2/product/dabac9584500be0c.png",
+      "alt": "4588",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.8333333333333334,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1800
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-59a462af2de956c1": {
+      "id": "2026-11-2-product-59a462af2de956c1",
+      "asset": "assets/editions/2026-11-2/product/59a462af2de956c1.png",
+      "alt": "6148",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-5d66cd59487e96be": {
+      "id": "2026-11-2-product-5d66cd59487e96be",
+      "asset": "assets/editions/2026-11-2/product/5d66cd59487e96be.png",
+      "alt": "8570",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1254,
+        "height": 1254
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-e5170bc2d6fc5120": {
+      "id": "2026-11-2-product-e5170bc2d6fc5120",
+      "asset": "assets/editions/2026-11-2/product/e5170bc2d6fc5120.png",
+      "alt": "1933",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-86de7c41286cddd8": {
+      "id": "2026-11-2-product-86de7c41286cddd8",
+      "asset": "assets/editions/2026-11-2/product/86de7c41286cddd8.png",
+      "alt": "4581",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-dd760db0971e36cc": {
+      "id": "2026-11-2-product-dd760db0971e36cc",
+      "asset": "assets/editions/2026-11-2/product/dd760db0971e36cc.png",
+      "alt": "4660",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-6ae70d54d28379a9": {
+      "id": "2026-11-2-product-6ae70d54d28379a9",
+      "asset": "assets/editions/2026-11-2/product/6ae70d54d28379a9.png",
+      "alt": "9591",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-7841c929d14d0331": {
+      "id": "2026-11-2-product-7841c929d14d0331",
+      "asset": "assets/editions/2026-11-2/product/7841c929d14d0331.png",
+      "alt": "1819",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-4fd7f99432669131": {
+      "id": "2026-11-2-product-4fd7f99432669131",
+      "asset": "assets/editions/2026-11-2/product/4fd7f99432669131.png",
+      "alt": "4588",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-0bb4f205f8f9eb28": {
+      "id": "2026-11-2-product-0bb4f205f8f9eb28",
+      "asset": "assets/editions/2026-11-2/product/0bb4f205f8f9eb28.png",
+      "alt": "9592",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-1f962e7da823cbcb": {
+      "id": "2026-11-2-product-1f962e7da823cbcb",
+      "asset": "assets/editions/2026-11-2/product/1f962e7da823cbcb.png",
+      "alt": "4036",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-27d995ad08893103": {
+      "id": "2026-11-2-product-27d995ad08893103",
+      "asset": "assets/editions/2026-11-2/product/27d995ad08893103.png",
+      "alt": "1928",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-56f640b045cc5c8a": {
+      "id": "2026-11-2-product-56f640b045cc5c8a",
+      "asset": "assets/editions/2026-11-2/product/56f640b045cc5c8a.png",
+      "alt": "4037",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo",
+      "backgroundReview": true
+    },
+    "2026-11-2-product-808ecabb726f525c": {
+      "id": "2026-11-2-product-808ecabb726f525c",
+      "asset": "assets/editions/2026-11-2/product/808ecabb726f525c.png",
+      "alt": "4048",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-9ee1de9e2cdf1396": {
+      "id": "2026-11-2-product-9ee1de9e2cdf1396",
+      "asset": "assets/editions/2026-11-2/product/9ee1de9e2cdf1396.png",
+      "alt": "8126",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-f6182b3ddb707903": {
+      "id": "2026-11-2-product-f6182b3ddb707903",
+      "asset": "assets/editions/2026-11-2/product/f6182b3ddb707903.png",
+      "alt": "8180",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-83e66f27c9aba259": {
+      "id": "2026-11-2-outfit-83e66f27c9aba259",
+      "asset": "assets/editions/2026-11-2/outfit/83e66f27c9aba259.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.4527473189465743,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 632,
+        "height": 1397
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-3a9e46309c729aeb": {
+      "id": "2026-11-2-outfit-3a9e46309c729aeb",
+      "asset": "assets/editions/2026-11-2/outfit/3a9e46309c729aeb.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.45289464029759063,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 605,
+        "height": 1336
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-a5c7c99ab7bf22bb": {
+      "id": "2026-11-2-product-a5c7c99ab7bf22bb",
+      "asset": "assets/editions/2026-11-2/product/a5c7c99ab7bf22bb.png",
+      "alt": "4037",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo",
+      "backgroundReview": true
+    },
+    "2026-11-2-product-d1435a832797cf65": {
+      "id": "2026-11-2-product-d1435a832797cf65",
+      "asset": "assets/editions/2026-11-2/product/d1435a832797cf65.png",
+      "alt": "4045",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-1caf31b12fef18a0": {
+      "id": "2026-11-2-outfit-1caf31b12fef18a0",
+      "asset": "assets/editions/2026-11-2/outfit/1caf31b12fef18a0.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.45067249769254986,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 631,
+        "height": 1401
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-f3dbb26153cdbe42": {
+      "id": "2026-11-2-outfit-f3dbb26153cdbe42",
+      "asset": "assets/editions/2026-11-2/outfit/f3dbb26153cdbe42.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.44885897152475723,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 606,
+        "height": 1350
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-280e474f27ddb867": {
+      "id": "2026-11-2-product-280e474f27ddb867",
+      "asset": "assets/editions/2026-11-2/product/280e474f27ddb867.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-35574c4a05e61c4b": {
+      "id": "2026-11-2-outfit-35574c4a05e61c4b",
+      "asset": "assets/editions/2026-11-2/outfit/35574c4a05e61c4b.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.46960496154983733,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 668,
+        "height": 1422
+      },
+      "role": "photo"
+    },
+    "2026-11-2-outfit-37341d11db50d3b4": {
+      "id": "2026-11-2-outfit-37341d11db50d3b4",
+      "asset": "assets/editions/2026-11-2/outfit/37341d11db50d3b4.jpg",
+      "alt": "outfit",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.46781807413600895,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 773,
+        "height": 1653
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-abfc3ba0e2786c24": {
+      "id": "2026-11-1-unisex-abfc3ba0e2786c24",
+      "asset": "assets/editions/2026-11-1/unisex/abfc3ba0e2786c24.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-efd22af2d9fd950b": {
+      "id": "2026-11-1-unisex-efd22af2d9fd950b",
+      "asset": "assets/editions/2026-11-1/unisex/efd22af2d9fd950b.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7543046357615895,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2278,
+        "height": 3020
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-b9cb06ec42433eae": {
+      "id": "2026-11-1-unisex-b9cb06ec42433eae",
+      "asset": "assets/editions/2026-11-1/unisex/b9cb06ec42433eae.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7534791252485089,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2274,
+        "height": 3018
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-cda3689b9e115241": {
+      "id": "2026-11-1-unisex-cda3689b9e115241",
+      "asset": "assets/editions/2026-11-1/unisex/cda3689b9e115241.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7534791252485089,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2274,
+        "height": 3018
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-dfa2a4e4be653fcf": {
+      "id": "2026-11-1-unisex-dfa2a4e4be653fcf",
+      "asset": "assets/editions/2026-11-1/unisex/dfa2a4e4be653fcf.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-07936619087a3b5f": {
+      "id": "2026-11-1-unisex-07936619087a3b5f",
+      "asset": "assets/editions/2026-11-1/unisex/07936619087a3b5f.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7556142668428005,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2288,
+        "height": 3028
+      },
+      "role": "photo"
+    },
+    "2026-11-1-unisex-8cd36d82eb2d9502": {
+      "id": "2026-11-1-unisex-8cd36d82eb2d9502",
+      "asset": "assets/editions/2026-11-1/unisex/8cd36d82eb2d9502.jpg",
+      "alt": "unisex",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-woman-62c29f1edbc026f9": {
+      "id": "2026-11-1-woman-62c29f1edbc026f9",
+      "asset": "assets/editions/2026-11-1/woman/62c29f1edbc026f9.jpg",
+      "alt": "woman",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.753315649867374,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2272,
+        "height": 3016
+      },
+      "role": "photo"
+    },
+    "2026-11-1-woman-be66767b614338ae": {
+      "id": "2026-11-1-woman-be66767b614338ae",
+      "asset": "assets/editions/2026-11-1/woman/be66767b614338ae.jpg",
+      "alt": "woman",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7556142668428005,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2288,
+        "height": 3028
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-00aab4211b524ac0": {
+      "id": "2026-11-1-bag-00aab4211b524ac0",
+      "asset": "assets/editions/2026-11-1/bag/00aab4211b524ac0.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-3b7846b10e1d8f3b": {
+      "id": "2026-11-1-bag-3b7846b10e1d8f3b",
+      "asset": "assets/editions/2026-11-1/bag/3b7846b10e1d8f3b.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7543046357615895,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2278,
+        "height": 3020
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-5e5eeb46034ad1e5": {
+      "id": "2026-11-1-bag-5e5eeb46034ad1e5",
+      "asset": "assets/editions/2026-11-1/bag/5e5eeb46034ad1e5.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7546296296296297,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2282,
+        "height": 3024
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-1a7dd0f7f590f0e3": {
+      "id": "2026-11-1-bag-1a7dd0f7f590f0e3",
+      "asset": "assets/editions/2026-11-1/bag/1a7dd0f7f590f0e3.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-ba531681934ff647": {
+      "id": "2026-11-1-bag-ba531681934ff647",
+      "asset": "assets/editions/2026-11-1/bag/ba531681934ff647.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7556142668428005,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2288,
+        "height": 3028
+      },
+      "role": "photo"
+    },
+    "2026-11-1-bag-860474a303b5ee32": {
+      "id": "2026-11-1-bag-860474a303b5ee32",
+      "asset": "assets/editions/2026-11-1/bag/860474a303b5ee32.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7547918043621943,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2284,
+        "height": 3026
+      },
+      "role": "photo"
+    },
+    "2026-11-2-bag-72d9373c2778b941": {
+      "id": "2026-11-2-bag-72d9373c2778b941",
+      "asset": "assets/editions/2026-11-2/bag/72d9373c2778b941.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-2-bag-40ddfad71dac33da": {
+      "id": "2026-11-2-bag-40ddfad71dac33da",
+      "asset": "assets/editions/2026-11-2/bag/40ddfad71dac33da.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3234265734265733,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3028,
+        "height": 2288
+      },
+      "role": "photo"
+    },
+    "2026-11-2-bag-f5cc254a8406b324": {
+      "id": "2026-11-2-bag-f5cc254a8406b324",
+      "asset": "assets/editions/2026-11-2/bag/f5cc254a8406b324.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7519946808510638,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2262,
+        "height": 3008
+      },
+      "role": "photo"
+    },
+    "2026-11-2-bag-3e6edba92ae6bd79": {
+      "id": "2026-11-2-bag-3e6edba92ae6bd79",
+      "asset": "assets/editions/2026-11-2/bag/3e6edba92ae6bd79.jpg",
+      "alt": "bag",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.75,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2250,
+        "height": 3000
+      },
+      "role": "photo"
+    },
+    "2026-11-1-acc-44e8c99528f51afd": {
+      "id": "2026-11-1-acc-44e8c99528f51afd",
+      "asset": "assets/editions/2026-11-1/acc/44e8c99528f51afd.jpg",
+      "alt": "acc",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3333333333333333,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3000,
+        "height": 2250
+      },
+      "role": "photo"
+    },
+    "s28-pic-24": {
+      "id": "s28-pic-24",
+      "frame": {
+        "x": 6.692536,
+        "y": 4.602452,
+        "width": 1.550372,
+        "height": 2.135024,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 9,
+      "asset": "assets/media/image132.png",
+      "alt": "그림 23",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "s28-pic-26": {
+      "id": "s28-pic-26",
+      "frame": {
+        "x": 8.396555,
+        "y": 4.602452,
+        "width": 2.290966,
+        "height": 2.001089,
+        "rotation": 0.0,
+        "flipH": false,
+        "flipV": false
+      },
+      "z": 10,
+      "asset": "assets/media/image133.png",
+      "alt": "그림 25",
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "role": "photo",
+      "comments": []
+    },
+    "2026-11-1-headwear-4aae9fac8ff11918": {
+      "id": "2026-11-1-headwear-4aae9fac8ff11918",
+      "asset": "assets/editions/2026-11-1/headwear/4aae9fac8ff11918.jpg",
+      "alt": "headwear",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3333333333333333,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3000,
+        "height": 2250
+      },
+      "role": "photo"
+    },
+    "2026-11-1-headwear-3a47a23b3fccfd15": {
+      "id": "2026-11-1-headwear-3a47a23b3fccfd15",
+      "asset": "assets/editions/2026-11-1/headwear/3a47a23b3fccfd15.jpg",
+      "alt": "headwear",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7509986684420772,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2256,
+        "height": 3004
+      },
+      "role": "photo"
+    },
+    "2026-11-2-headwear-d3dc2cd95e6c44cb": {
+      "id": "2026-11-2-headwear-d3dc2cd95e6c44cb",
+      "asset": "assets/editions/2026-11-2/headwear/d3dc2cd95e6c44cb.jpg",
+      "alt": "headwear",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 0.7556142668428005,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 2288,
+        "height": 3028
+      },
+      "role": "photo"
+    },
+    "2026-11-2-table-aec76d28c66fc3f6": {
+      "id": "2026-11-2-table-aec76d28c66fc3f6",
+      "asset": "assets/editions/2026-11-2/table/aec76d28c66fc3f6.png",
+      "alt": "table",
+      "frame": {
+        "x": 0.35,
+        "y": 0.15000000000000036,
+        "width": 5.0,
+        "height": 6.0,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "r": 0,
+        "t": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1203,
+        "height": 1444
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-60fe8a94cd0112c8": {
+      "id": "2026-11-2-product-60fe8a94cd0112c8",
+      "asset": "assets/editions/2026-11-2/product/60fe8a94cd0112c8.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-dafee2cac0ee1848": {
+      "id": "2026-11-2-product-dafee2cac0ee1848",
+      "asset": "assets/editions/2026-11-2/product/dafee2cac0ee1848.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-2e44c9a8adaf25e2": {
+      "id": "2026-11-2-product-2e44c9a8adaf25e2",
+      "asset": "assets/editions/2026-11-2/product/2e44c9a8adaf25e2.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-27c60ab835550478": {
+      "id": "2026-11-2-product-27c60ab835550478",
+      "asset": "assets/editions/2026-11-2/product/27c60ab835550478.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-44fdfd706dc131f5": {
+      "id": "2026-11-2-product-44fdfd706dc131f5",
+      "asset": "assets/editions/2026-11-2/product/44fdfd706dc131f5.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-0fa8bae181271f24": {
+      "id": "2026-11-2-product-0fa8bae181271f24",
+      "asset": "assets/editions/2026-11-2/product/0fa8bae181271f24.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-f466aead680f7aee": {
+      "id": "2026-11-2-product-f466aead680f7aee",
+      "asset": "assets/editions/2026-11-2/product/f466aead680f7aee.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-59d3c11959e0bd31": {
+      "id": "2026-11-2-product-59d3c11959e0bd31",
+      "asset": "assets/editions/2026-11-2/product/59d3c11959e0bd31.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-cc20072830aba3c8": {
+      "id": "2026-11-2-product-cc20072830aba3c8",
+      "asset": "assets/editions/2026-11-2/product/cc20072830aba3c8.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-eba17d62e9779eb4": {
+      "id": "2026-11-2-product-eba17d62e9779eb4",
+      "asset": "assets/editions/2026-11-2/product/eba17d62e9779eb4.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5": {
+      "id": "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5",
+      "asset": "assets/editions/2026-11-2/vp-import/8799837798a142ed9fb2e06b47364cb5.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-35364436c1064392a3a2b35404455421": {
+      "id": "2026-11-2-vp-import-35364436c1064392a3a2b35404455421",
+      "asset": "assets/editions/2026-11-2/vp-import/35364436c1064392a3a2b35404455421.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189": {
+      "id": "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189",
+      "asset": "assets/editions/2026-11-2/vp-import/37e6c4696f7d420aac7fe1528f214189.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1": {
+      "id": "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1",
+      "asset": "assets/editions/2026-11-2/vp-import/53daf05bc8974c308a74c976d957aaa1.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5": {
+      "id": "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5",
+      "asset": "assets/editions/2026-11-2/vp-import/51b9dd06d29a4af98aadd54454313ef5.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4": {
+      "id": "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4",
+      "asset": "assets/editions/2026-11-2/vp-import/5562cc59acbd49c684689ee5347918e4.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a": {
+      "id": "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a",
+      "asset": "assets/editions/2026-11-2/vp-import/3823ae49c2974c4aaa778369578a263a.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e": {
+      "id": "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e",
+      "asset": "assets/editions/2026-11-2/vp-import/2fd6dccb940740abbc296ee36e4d689e.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-583560824bd9777e": {
+      "id": "2026-11-2-product-583560824bd9777e",
+      "asset": "assets/editions/2026-11-2/product/583560824bd9777e.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-045a48ad6dae2807": {
+      "id": "2026-11-2-product-045a48ad6dae2807",
+      "asset": "assets/editions/2026-11-2/product/045a48ad6dae2807.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-388eba72fb1fab95": {
+      "id": "2026-11-2-product-388eba72fb1fab95",
+      "asset": "assets/editions/2026-11-2/product/388eba72fb1fab95.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-product-b6a855a8b3d1c40b": {
+      "id": "2026-11-2-product-b6a855a8b3d1c40b",
+      "asset": "assets/editions/2026-11-2/product/b6a855a8b3d1c40b.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-table-92dd186a2dd9bd99": {
+      "id": "2026-11-2-table-92dd186a2dd9bd99",
+      "asset": "assets/editions/2026-11-2/table/92dd186a2dd9bd99.png",
+      "alt": "table",
+      "frame": {
+        "x": 0.35,
+        "y": 0.15000000000000036,
+        "width": 5.0,
+        "height": 4.777864380358535,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "r": 0,
+        "t": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1381,
+        "height": 1319
+      },
+      "role": "photo"
+    },
+    "2026-11-2-table-e1034db24ab312d1": {
+      "id": "2026-11-2-table-e1034db24ab312d1",
+      "asset": "assets/editions/2026-11-2/table/e1034db24ab312d1.png",
+      "alt": "table",
+      "frame": {
+        "x": 0.35,
+        "y": 2.552962073873918,
+        "width": 5.0,
+        "height": 3.75,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "r": 0,
+        "t": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1527,
+        "height": 1145
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2": {
+      "id": "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2",
+      "asset": "assets/editions/2026-11-2/vp-import/ec771dc6ef3c471b96e3931c3a1312f2.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb": {
+      "id": "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb",
+      "asset": "assets/editions/2026-11-2/vp-import/8349469206a24769ad21c86b7a6b63bb.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87": {
+      "id": "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87",
+      "asset": "assets/editions/2026-11-2/vp-import/ef5227570e8949b696030e569be21b87.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece": {
+      "id": "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece",
+      "asset": "assets/editions/2026-11-2/vp-import/ad349b5383a648f99ccf8cf398c94ece.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5": {
+      "id": "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5",
+      "asset": "assets/editions/2026-11-2/vp-import/a06ce16244d34fe3a3e647d38db0a6e5.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c": {
+      "id": "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c",
+      "asset": "assets/editions/2026-11-2/vp-import/e26657db98e74e5588de16b50c07123c.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486": {
+      "id": "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486",
+      "asset": "assets/editions/2026-11-2/vp-import/ba0770fe076a462c87b9669d996b3486.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32": {
+      "id": "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32",
+      "asset": "assets/editions/2026-11-2/vp-import/d9628f5881dc4d98a54c68747d3a1d32.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb": {
+      "id": "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb",
+      "asset": "assets/editions/2026-11-2/vp-import/c1a91112b433454bbb5d2a9f60dc8dbb.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71": {
+      "id": "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71",
+      "asset": "assets/editions/2026-11-2/vp-import/5568d634ec1345d5bbb290d5d158ec71.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d": {
+      "id": "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d",
+      "asset": "assets/editions/2026-11-2/vp-import/5017c04fb4ca4047b429fb5a709b121d.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8": {
+      "id": "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8",
+      "asset": "assets/editions/2026-11-2/vp-import/21ee79564b6a4f378bd6c14341f9ebc8.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-table-42101568b73c0511": {
+      "id": "2026-11-2-table-42101568b73c0511",
+      "asset": "assets/editions/2026-11-2/table/42101568b73c0511.png",
+      "alt": "table",
+      "frame": {
+        "x": 0.35,
+        "y": 1.1386940570055515,
+        "width": 5.0,
+        "height": 3.75,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "r": 0,
+        "t": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1598,
+        "height": 1198
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff": {
+      "id": "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff",
+      "asset": "assets/editions/2026-11-2/vp-import/2acdb7eb36f04cd39c6c187e24cd53ff.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b": {
+      "id": "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b",
+      "asset": "assets/editions/2026-11-2/vp-import/e37f338d99c348e38f8a7c7a9690d78b.png",
+      "alt": "4039",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5": {
+      "id": "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5",
+      "asset": "assets/editions/2026-11-2/vp-import/0834d1cfde6e42968251c4abe2bc3dc5.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c": {
+      "id": "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c",
+      "asset": "assets/editions/2026-11-2/vp-import/ad307564221f42e5b0d5c0c9ba09a05c.png",
+      "alt": "4040",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a": {
+      "id": "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a",
+      "asset": "assets/editions/2026-11-2/vp-import/146bf936167a4ff1bee00aca1cc8815a.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-756b731e50b445049594e02f5e187128": {
+      "id": "2026-11-2-vp-import-756b731e50b445049594e02f5e187128",
+      "asset": "assets/editions/2026-11-2/vp-import/756b731e50b445049594e02f5e187128.png",
+      "alt": "4080",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff": {
+      "id": "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff",
+      "asset": "assets/editions/2026-11-2/vp-import/d832ed9fdca6420cb4c7593c2f5740ff.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf": {
+      "id": "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf",
+      "asset": "assets/editions/2026-11-2/vp-import/6ce0e0251e384810b87433c6409df6cf.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62": {
+      "id": "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62",
+      "asset": "assets/editions/2026-11-2/vp-import/550a3315c0bc4c5dbf93e836c0286a62.png",
+      "alt": "1929",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8": {
+      "id": "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8",
+      "asset": "assets/editions/2026-11-2/vp-import/3773422b61914859801e65cadc8c2fe8.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959": {
+      "id": "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959",
+      "asset": "assets/editions/2026-11-2/vp-import/f4b84956b046445ea2a09d6e21e93959.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847": {
+      "id": "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847",
+      "asset": "assets/editions/2026-11-2/vp-import/d401cc68ff004f4689873ec11d465847.png",
+      "alt": "4671",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.0,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 1500,
+        "height": 1500
+      },
+      "role": "photo"
+    },
+    "2026-11-1-panorama-ea3e1e18f5dc755f": {
+      "id": "2026-11-1-panorama-ea3e1e18f5dc755f",
+      "asset": "assets/editions/2026-11-1/panorama/ea3e1e18f5dc755f.jpg",
+      "alt": "panorama",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3251533742331287,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3024,
+        "height": 2282
+      },
+      "role": "photo"
+    },
+    "2026-11-1-panorama-27a979152df9d652": {
+      "id": "2026-11-1-panorama-27a979152df9d652",
+      "asset": "assets/editions/2026-11-1/panorama/27a979152df9d652.jpg",
+      "alt": "panorama",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3333333333333333,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3000,
+        "height": 2250
+      },
+      "role": "photo"
+    },
+    "2026-11-1-panorama-bae39b45d6b2467e": {
+      "id": "2026-11-1-panorama-bae39b45d6b2467e",
+      "asset": "assets/editions/2026-11-1/panorama/bae39b45d6b2467e.jpg",
+      "alt": "panorama",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1.3251533742331287,
+        "height": 1,
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false
+      },
+      "crop": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "opacity": 1,
+      "z": 1,
+      "naturalSize": {
+        "width": 3024,
+        "height": 2282
+      },
+      "role": "photo"
+    }
+  },
+  "products": {
+    "2026-11-2-product-60fe8a94cd0112c8-item": {
+      "id": "2026-11-2-product-60fe8a94cd0112c8-item",
+      "photoId": "2026-11-2-product-60fe8a94cd0112c8",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-product-dafee2cac0ee1848-item": {
+      "id": "2026-11-2-product-dafee2cac0ee1848-item",
+      "photoId": "2026-11-2-product-dafee2cac0ee1848",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-product-2e44c9a8adaf25e2-item": {
+      "id": "2026-11-2-product-2e44c9a8adaf25e2-item",
+      "photoId": "2026-11-2-product-2e44c9a8adaf25e2",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-product-27c60ab835550478-item": {
+      "id": "2026-11-2-product-27c60ab835550478-item",
+      "photoId": "2026-11-2-product-27c60ab835550478",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-product-44fdfd706dc131f5-item": {
+      "id": "2026-11-2-product-44fdfd706dc131f5-item",
+      "photoId": "2026-11-2-product-44fdfd706dc131f5",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-product-0fa8bae181271f24-item": {
+      "id": "2026-11-2-product-0fa8bae181271f24-item",
+      "photoId": "2026-11-2-product-0fa8bae181271f24",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-product-f466aead680f7aee-item": {
+      "id": "2026-11-2-product-f466aead680f7aee-item",
+      "photoId": "2026-11-2-product-f466aead680f7aee",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-product-59d3c11959e0bd31-item": {
+      "id": "2026-11-2-product-59d3c11959e0bd31-item",
+      "photoId": "2026-11-2-product-59d3c11959e0bd31",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-product-cc20072830aba3c8-item": {
+      "id": "2026-11-2-product-cc20072830aba3c8-item",
+      "photoId": "2026-11-2-product-cc20072830aba3c8",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-product-eba17d62e9779eb4-item": {
+      "id": "2026-11-2-product-eba17d62e9779eb4-item",
+      "photoId": "2026-11-2-product-eba17d62e9779eb4",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5-item": {
+      "id": "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5-item",
+      "photoId": "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-35364436c1064392a3a2b35404455421-item": {
+      "id": "2026-11-2-vp-import-35364436c1064392a3a2b35404455421-item",
+      "photoId": "2026-11-2-vp-import-35364436c1064392a3a2b35404455421",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189-item": {
+      "id": "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189-item",
+      "photoId": "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1-item": {
+      "id": "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1-item",
+      "photoId": "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5-item": {
+      "id": "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5-item",
+      "photoId": "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4-item": {
+      "id": "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4-item",
+      "photoId": "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a-item": {
+      "id": "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a-item",
+      "photoId": "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e-item": {
+      "id": "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e-item",
+      "photoId": "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-product-583560824bd9777e-item": {
+      "id": "2026-11-2-product-583560824bd9777e-item",
+      "photoId": "2026-11-2-product-583560824bd9777e",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-product-045a48ad6dae2807-item": {
+      "id": "2026-11-2-product-045a48ad6dae2807-item",
+      "photoId": "2026-11-2-product-045a48ad6dae2807",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-product-388eba72fb1fab95-item": {
+      "id": "2026-11-2-product-388eba72fb1fab95-item",
+      "photoId": "2026-11-2-product-388eba72fb1fab95",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-product-b6a855a8b3d1c40b-item": {
+      "id": "2026-11-2-product-b6a855a8b3d1c40b-item",
+      "photoId": "2026-11-2-product-b6a855a8b3d1c40b",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2-item": {
+      "id": "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2-item",
+      "photoId": "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb-item": {
+      "id": "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb-item",
+      "photoId": "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87-item": {
+      "id": "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87-item",
+      "photoId": "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece-item": {
+      "id": "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece-item",
+      "photoId": "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5-item": {
+      "id": "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5-item",
+      "photoId": "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c-item": {
+      "id": "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c-item",
+      "photoId": "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486-item": {
+      "id": "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486-item",
+      "photoId": "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32-item": {
+      "id": "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32-item",
+      "photoId": "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb-item": {
+      "id": "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb-item",
+      "photoId": "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71-item": {
+      "id": "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71-item",
+      "photoId": "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d-item": {
+      "id": "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d-item",
+      "photoId": "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8-item": {
+      "id": "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8-item",
+      "photoId": "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff-item": {
+      "id": "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff-item",
+      "photoId": "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b-item": {
+      "id": "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b-item",
+      "photoId": "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b",
+      "code": "4039",
+      "name": ""
+    },
+    "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5-item": {
+      "id": "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5-item",
+      "photoId": "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c-item": {
+      "id": "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c-item",
+      "photoId": "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c",
+      "code": "4040",
+      "name": ""
+    },
+    "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a-item": {
+      "id": "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a-item",
+      "photoId": "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-756b731e50b445049594e02f5e187128-item": {
+      "id": "2026-11-2-vp-import-756b731e50b445049594e02f5e187128-item",
+      "photoId": "2026-11-2-vp-import-756b731e50b445049594e02f5e187128",
+      "code": "4080",
+      "name": ""
+    },
+    "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff-item": {
+      "id": "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff-item",
+      "photoId": "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf-item": {
+      "id": "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf-item",
+      "photoId": "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62-item": {
+      "id": "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62-item",
+      "photoId": "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62",
+      "code": "1929",
+      "name": ""
+    },
+    "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8-item": {
+      "id": "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8-item",
+      "photoId": "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959-item": {
+      "id": "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959-item",
+      "photoId": "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959",
+      "code": "4671",
+      "name": ""
+    },
+    "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847-item": {
+      "id": "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847-item",
+      "photoId": "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847",
+      "code": "4671",
+      "name": ""
+    }
+  },
+  "keyNotes": [],
+  "keyItem": {
+    "comment": [
+      "해당 상품은 26AW 집중 노출 및 판매 진행하는 상품입니다.",
+      "메인 동선 및 주요 위치 우선 노출해주시고, 착장 및 DP 적극 활용 부탁드립니다."
+    ],
+    "groups": [
+      {
+        "id": "retro-pigment",
+        "name": "RETRO PIGMENT",
+        "items": [
+          {
+            "id": "key-1512",
+            "photoId": "s10-pic-35",
+            "name": "",
+            "code": "1512"
+          },
+          {
+            "id": "key-4034",
+            "photoId": "s10-pic-39",
+            "name": "",
+            "code": "4034"
+          },
+          {
+            "id": "key-3406",
+            "photoId": "s10-pic-37",
+            "name": "",
+            "code": "3406"
+          }
+        ]
+      },
+      {
+        "id": "super-light",
+        "name": "SUPER LIGHT",
+        "items": [
+          {
+            "id": "key-1516",
+            "photoId": "s10-pic-30",
+            "name": "",
+            "code": "1516"
+          },
+          {
+            "id": "key-4046",
+            "photoId": "s10-pic-32",
+            "name": "",
+            "code": "4046"
+          },
+          {
+            "id": "key-4047",
+            "photoId": "s10-pic-28",
+            "name": "",
+            "code": "4047"
+          }
+        ]
+      },
+      {
+        "id": "reversible-check",
+        "name": "REVERSIBLE CHECK",
+        "items": [
+          {
+            "id": "key-3413",
+            "photoId": "s10-pic-42",
+            "name": "",
+            "code": "3413"
+          },
+          {
+            "id": "key-4041",
+            "photoId": "s10-pic-44",
+            "name": "",
+            "code": "4041"
+          }
+        ]
+      }
+    ],
+    "galleries": [
+      {
+        "id": "gallery-11",
+        "label": "RETRO PIGMENT",
+        "columns": 3,
+        "photoIds": [
+          "s11-pic-22",
+          "s11-pic-24",
+          "s11-pic-18"
+        ]
+      },
+      {
+        "id": "gallery-12",
+        "label": "SUPER LIGHT",
+        "columns": 3,
+        "photoIds": [
+          "s12-pic-12",
+          "s12-pic-18",
+          "s12-pic-11"
+        ]
+      },
+      {
+        "id": "gallery-13",
+        "label": "REVERSIBLE CKECK",
+        "columns": 3,
+        "photoIds": [
+          "s13-pic-10",
+          "s13-pic-14",
+          "s13-pic-12"
+        ]
+      }
+    ]
+  },
+  "galleries": {
+    "unisex": [
+      {
+        "id": "2026-10-2-unisex",
+        "photoIds": [
+          "2026-11-1-unisex-8cd36d82eb2d9502",
+          "2026-11-1-unisex-b9cb06ec42433eae",
+          "2026-11-1-unisex-efd22af2d9fd950b",
+          "2026-11-1-unisex-abfc3ba0e2786c24",
+          "2026-11-1-unisex-cda3689b9e115241",
+          "2026-11-1-unisex-dfa2a4e4be653fcf",
+          "2026-11-1-unisex-07936619087a3b5f"
+        ],
+        "columns": 3
+      }
+    ],
+    "woman": [
+      {
+        "id": "2026-10-2-woman",
+        "photoIds": [
+          "2026-11-1-woman-62c29f1edbc026f9",
+          "2026-11-1-woman-be66767b614338ae"
+        ],
+        "columns": 3
+      }
+    ],
+    "bag": [
+      {
+        "id": "2026-10-2-bag",
+        "photoIds": [
+          "2026-11-1-bag-00aab4211b524ac0",
+          "2026-11-1-bag-3b7846b10e1d8f3b",
+          "2026-11-1-bag-860474a303b5ee32",
+          "2026-11-1-bag-5e5eeb46034ad1e5",
+          "2026-11-1-bag-1a7dd0f7f590f0e3",
+          "2026-11-1-bag-ba531681934ff647",
+          "2026-11-2-bag-72d9373c2778b941",
+          "2026-11-2-bag-40ddfad71dac33da",
+          "2026-11-2-bag-f5cc254a8406b324",
+          "2026-11-2-bag-3e6edba92ae6bd79"
+        ],
+        "columns": 3
+      }
+    ],
+    "acc": [
+      {
+        "id": "gallery-28",
+        "label": "",
+        "columns": 2,
+        "photoIds": [
+          "2026-11-1-acc-44e8c99528f51afd",
+          "s28-pic-24",
+          "s28-pic-26"
+        ],
+        "comment": "AI로 제작된 이미지로, 실제 상품과 디테일 차이가 있을 수 있습니다."
+      }
+    ],
+    "headwear": [
+      {
+        "id": "gallery-29",
+        "label": "",
+        "columns": 2,
+        "photoIds": [
+          "2026-11-1-headwear-3a47a23b3fccfd15",
+          "2026-11-1-headwear-4aae9fac8ff11918",
+          "2026-11-2-headwear-d3dc2cd95e6c44cb"
+        ]
+      },
+      {
+        "id": "gallery-30",
+        "label": "",
+        "columns": 2,
+        "photoIds": []
+      }
+    ]
+  },
+  "keyNotesSearchText": " · VMD팀 담당업무·\n\n업무 문의 시 아래 담당자를 참고 부탁드립니다.\n송 채 희 책임\n02-3433-6552 / 010-8370-1044\n\n신규 S.I / 매장 OPEN 일괄 / VP&POP-UP / 신규 소도구 일괄 개발(옷걸이,마네킨 등)\n\n\n안 성 민 책임\n02-3433-6542 / 010-4818-3412\n\n매장 관련 AS / 매장 폐점 일괄 /  행사 / 기존 소도구 일괄 관리(옷걸이,마네킨 등)\n\n\n곽 온 선임\n02-3433-6408 / 010-4144-6105\n\n매장 내 DISPLAY 일괄 / 시즌 비주얼 교체 / POP / VM 라운딩 관리\n",
+  "schedule": {
+    "month": "2026-11",
+    "months": [
+      "2026-11",
+      "2026-12"
+    ],
+    "shareLabel": "가이드 공유",
+    "uploadLabel": "사진 업로드",
+    "holidays": [
+      {
+        "date": "2026-10-03",
+        "name": "개천절"
+      },
+      {
+        "date": "2026-10-05",
+        "name": "대체공휴일"
+      },
+      {
+        "date": "2026-10-09",
+        "name": "한글날"
+      }
+    ],
+    "events": [
+      {
+        "id": "2026-11-2-schedule-dbc93fedab",
+        "plannedDate": "2026-11-27",
+        "explicitShareDate": "2026-11-27"
+      },
+      {
+        "id": "2026-11-2-schedule-84ddae5782",
+        "plannedDate": "2026-12-17",
+        "explicitShareDate": "2026-12-17"
+      }
+    ],
+    "currentEventId": "2026-11-2-schedule-dbc93fedab",
+    "familyDayRule": "third-friday",
+    "otherEvents": [],
+    "notes": []
+  },
+  "promotion": {
+    "photoId": "2026-11-1-pop-980a195121d7ce6e",
+    "name": "MORE KANGOL, MORE BENEFITS",
+    "status": "current",
+    "verbatimText": "- 11/13(금)~ 12월 중 종료 예정\n- 신상품 기본 할인율 20% 진행, 일부 30% 특가 진행\n\n★이월 50% 할인 한시적 운영 및 30% 전환 예정에 따라, POP 할인율 최대 30%로 표기한 점 참고 부탁드립니다.",
+    "id": "2026-11-1-pop-bbf648784b",
+    "pops": [
+      {
+        "photoId": "2026-11-1-pop-980a195121d7ce6e",
+        "name": "MORE KANGOL, MORE BENEFITS",
+        "status": "current",
+        "verbatimText": "- 11/13(금)~ 12월 중 종료 예정\n- 신상품 기본 할인율 20% 진행, 일부 30% 특가 진행\n\n★이월 50% 할인 한시적 운영 및 30% 전환 예정에 따라, POP 할인율 최대 30%로 표기한 점 참고 부탁드립니다.",
+        "id": "2026-11-1-pop-bbf648784b"
+      }
+    ]
+  },
+  "panorama": {
+    "photoIds": [
+      "2026-11-1-panorama-bae39b45d6b2467e",
+      "2026-11-1-panorama-27a979152df9d652",
+      "2026-11-1-panorama-ea3e1e18f5dc755f"
+    ],
+    "labels": [
+      "LEFT",
+      "MAIN",
+      "RIGHT"
+    ],
+    "columns": 3,
+    "columnWeights": [
+      1,
+      2.15,
+      1
+    ],
+    "fullImages": true,
+    "photoDisplays": {
+      "2026-11-1-panorama-27a979152df9d652": {
+        "ratio": 2.3801801801801803,
+        "crop": {
+          "l": 0,
+          "r": 0,
+          "t": 0.24278463820373797,
+          "b": 0.19864197671214923
+        }
+      },
+      "2026-11-1-panorama-bae39b45d6b2467e": {
+        "ratio": 1.655109489051095,
+        "crop": {
+          "l": 0,
+          "r": 0,
+          "t": 0.10955105514613436,
+          "b": 0.08963268148320083
+        }
+      },
+      "2026-11-1-panorama-ea3e1e18f5dc755f": {
+        "ratio": 1.3331987075928917,
+        "crop": {
+          "l": 0,
+          "r": 0,
+          "t": 0.003017304665067111,
+          "b": 0.003017304665067111
+        }
+      }
+    },
+    "instructionSource": "4.PANORAMA/디테일 기입.png",
+    "layout": {
+      "width": 1000,
+      "height": 240.05957380201255,
+      "frames": {
+        "2026-11-1-panorama-bae39b45d6b2467e": {
+          "x": 0,
+          "y": 34.73922940505287,
+          "width": 232.289156626506,
+          "height": 164.34670102681952
+        },
+        "2026-11-1-panorama-27a979152df9d652": {
+          "x": 246.54850824745364,
+          "y": 6.234413965087299,
+          "width": 499.42168674698786,
+          "height": 233.82515983692525
+        },
+        "2026-11-1-panorama-ea3e1e18f5dc755f": {
+          "x": 767.710843373494,
+          "y": 17.79535001733737,
+          "width": 232.289156626506,
+          "height": 198.2344598022505
+        }
+      }
+    }
+  },
+  "vp": [
+    {
+      "id": "2026-10-2-black-vertical",
+      "arrangementName": "",
+      "usageItems": [
+        {
+          "id": "34a5449ae061400eb5f26d2fe92bb7ad",
+          "name": "",
+          "productId": "2026-11-2-product-60fe8a94cd0112c8-item",
+          "photoId": "2026-11-2-product-60fe8a94cd0112c8",
+          "code": "4039"
+        },
+        {
+          "id": "93160609b70c410da90acab8de5e6a98",
+          "name": "",
+          "productId": "2026-11-2-product-dafee2cac0ee1848-item",
+          "photoId": "2026-11-2-product-dafee2cac0ee1848",
+          "code": "4039"
+        },
+        {
+          "id": "5ed9a59050c645f99e0961cd0040f483",
+          "name": "",
+          "productId": "2026-11-2-product-2e44c9a8adaf25e2-item",
+          "photoId": "2026-11-2-product-2e44c9a8adaf25e2",
+          "code": "4040"
+        },
+        {
+          "id": "65855fe0d2a34ede86f2d124dd6298a3",
+          "name": "",
+          "productId": "2026-11-2-product-27c60ab835550478-item",
+          "photoId": "2026-11-2-product-27c60ab835550478",
+          "code": "4040"
+        },
+        {
+          "id": "cd7689b9f3634bde81ff7134aa5469e8",
+          "name": "",
+          "productId": "2026-11-2-product-44fdfd706dc131f5-item",
+          "photoId": "2026-11-2-product-44fdfd706dc131f5",
+          "code": "4080"
+        },
+        {
+          "id": "97827cb8eccc40f7a5eecf78b34c9873",
+          "name": "",
+          "productId": "2026-11-2-product-0fa8bae181271f24-item",
+          "photoId": "2026-11-2-product-0fa8bae181271f24",
+          "code": "4080"
+        },
+        {
+          "id": "c232a3911541460db60af592ad9ee850",
+          "name": "",
+          "productId": "2026-11-2-product-f466aead680f7aee-item",
+          "photoId": "2026-11-2-product-f466aead680f7aee",
+          "code": "1929"
+        },
+        {
+          "id": "1bed41e40c8e4c758245459f52a88aa6",
+          "name": "",
+          "productId": "2026-11-2-product-59d3c11959e0bd31-item",
+          "photoId": "2026-11-2-product-59d3c11959e0bd31",
+          "code": "1929"
+        },
+        {
+          "id": "f12cc19ddcb34c07bf55823991bd9dfa",
+          "name": "",
+          "productId": "2026-11-2-product-cc20072830aba3c8-item",
+          "photoId": "2026-11-2-product-cc20072830aba3c8",
+          "code": "4671"
+        },
+        {
+          "id": "6eb764da418d4e42a651c80469718858",
+          "name": "",
+          "productId": "2026-11-2-product-eba17d62e9779eb4-item",
+          "photoId": "2026-11-2-product-eba17d62e9779eb4",
+          "code": "4671"
+        }
+      ],
+      "scene": {
+        "id": "2026-10-2-black-vertical-scene",
+        "nodes": [
+          {
+            "photoId": "2026-11-2-table-aec76d28c66fc3f6",
+            "role": "background"
+          }
+        ],
+        "floorY": 5.940393013100437,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 5.7,
+          "height": 6.452962073873918
+        }
+      }
+    },
+    {
+      "id": "2026-10-2-black-double",
+      "arrangementName": "",
+      "usageItems": [
+        {
+          "id": "8799837798a142ed9fb2e06b47364cb5",
+          "name": "",
+          "productId": "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5-item",
+          "photoId": "2026-11-2-vp-import-8799837798a142ed9fb2e06b47364cb5",
+          "code": "4039"
+        },
+        {
+          "id": "35364436c1064392a3a2b35404455421",
+          "name": "",
+          "productId": "2026-11-2-vp-import-35364436c1064392a3a2b35404455421-item",
+          "photoId": "2026-11-2-vp-import-35364436c1064392a3a2b35404455421",
+          "code": "4039"
+        },
+        {
+          "id": "37e6c4696f7d420aac7fe1528f214189",
+          "name": "",
+          "productId": "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189-item",
+          "photoId": "2026-11-2-vp-import-37e6c4696f7d420aac7fe1528f214189",
+          "code": "4040"
+        },
+        {
+          "id": "53daf05bc8974c308a74c976d957aaa1",
+          "name": "",
+          "productId": "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1-item",
+          "photoId": "2026-11-2-vp-import-53daf05bc8974c308a74c976d957aaa1",
+          "code": "4040"
+        },
+        {
+          "id": "51b9dd06d29a4af98aadd54454313ef5",
+          "name": "",
+          "productId": "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5-item",
+          "photoId": "2026-11-2-vp-import-51b9dd06d29a4af98aadd54454313ef5",
+          "code": "4080"
+        },
+        {
+          "id": "5562cc59acbd49c684689ee5347918e4",
+          "name": "",
+          "productId": "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4-item",
+          "photoId": "2026-11-2-vp-import-5562cc59acbd49c684689ee5347918e4",
+          "code": "4080"
+        },
+        {
+          "id": "3823ae49c2974c4aaa778369578a263a",
+          "name": "",
+          "productId": "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a-item",
+          "photoId": "2026-11-2-vp-import-3823ae49c2974c4aaa778369578a263a",
+          "code": "1929"
+        },
+        {
+          "id": "2fd6dccb940740abbc296ee36e4d689e",
+          "name": "",
+          "productId": "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e-item",
+          "photoId": "2026-11-2-vp-import-2fd6dccb940740abbc296ee36e4d689e",
+          "code": "1929"
+        },
+        {
+          "id": "63b27680d4054cb18a7bc00124dc3a6e",
+          "name": "",
+          "productId": "2026-11-2-product-583560824bd9777e-item",
+          "photoId": "2026-11-2-product-583560824bd9777e",
+          "code": "1929"
+        },
+        {
+          "id": "aad738afc1e94b4dbbb461f2d5d52b8a",
+          "name": "",
+          "productId": "2026-11-2-product-045a48ad6dae2807-item",
+          "photoId": "2026-11-2-product-045a48ad6dae2807",
+          "code": "4671"
+        },
+        {
+          "id": "5d85accc4b0147b3af1c9f8a476305e7",
+          "name": "",
+          "productId": "2026-11-2-product-388eba72fb1fab95-item",
+          "photoId": "2026-11-2-product-388eba72fb1fab95",
+          "code": "4671"
+        },
+        {
+          "id": "5b1ca17d1e364f35bf629f2004acbcb4",
+          "name": "",
+          "productId": "2026-11-2-product-b6a855a8b3d1c40b-item",
+          "photoId": "2026-11-2-product-b6a855a8b3d1c40b",
+          "code": "4671"
+        }
+      ],
+      "scene": {
+        "id": "2026-10-2-black-double-scene",
+        "nodes": [
+          {
+            "photoId": "2026-11-2-table-92dd186a2dd9bd99",
+            "role": "background"
+          }
+        ],
+        "floorY": 4.826539360872955,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 5.7,
+          "height": 5.077864380358536
+        }
+      }
+    },
+    {
+      "id": "2026-10-2-green-cubic",
+      "arrangementName": "",
+      "usageItems": [
+        {
+          "id": "ec771dc6ef3c471b96e3931c3a1312f2",
+          "name": "",
+          "productId": "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2-item",
+          "photoId": "2026-11-2-vp-import-ec771dc6ef3c471b96e3931c3a1312f2",
+          "code": "4039"
+        },
+        {
+          "id": "8349469206a24769ad21c86b7a6b63bb",
+          "name": "",
+          "productId": "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb-item",
+          "photoId": "2026-11-2-vp-import-8349469206a24769ad21c86b7a6b63bb",
+          "code": "4039"
+        },
+        {
+          "id": "ef5227570e8949b696030e569be21b87",
+          "name": "",
+          "productId": "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87-item",
+          "photoId": "2026-11-2-vp-import-ef5227570e8949b696030e569be21b87",
+          "code": "4040"
+        },
+        {
+          "id": "ad349b5383a648f99ccf8cf398c94ece",
+          "name": "",
+          "productId": "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece-item",
+          "photoId": "2026-11-2-vp-import-ad349b5383a648f99ccf8cf398c94ece",
+          "code": "4040"
+        },
+        {
+          "id": "a06ce16244d34fe3a3e647d38db0a6e5",
+          "name": "",
+          "productId": "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5-item",
+          "photoId": "2026-11-2-vp-import-a06ce16244d34fe3a3e647d38db0a6e5",
+          "code": "4080"
+        },
+        {
+          "id": "e26657db98e74e5588de16b50c07123c",
+          "name": "",
+          "productId": "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c-item",
+          "photoId": "2026-11-2-vp-import-e26657db98e74e5588de16b50c07123c",
+          "code": "4080"
+        },
+        {
+          "id": "ba0770fe076a462c87b9669d996b3486",
+          "name": "",
+          "productId": "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486-item",
+          "photoId": "2026-11-2-vp-import-ba0770fe076a462c87b9669d996b3486",
+          "code": "1929"
+        },
+        {
+          "id": "d9628f5881dc4d98a54c68747d3a1d32",
+          "name": "",
+          "productId": "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32-item",
+          "photoId": "2026-11-2-vp-import-d9628f5881dc4d98a54c68747d3a1d32",
+          "code": "1929"
+        },
+        {
+          "id": "c1a91112b433454bbb5d2a9f60dc8dbb",
+          "name": "",
+          "productId": "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb-item",
+          "photoId": "2026-11-2-vp-import-c1a91112b433454bbb5d2a9f60dc8dbb",
+          "code": "1929"
+        },
+        {
+          "id": "5568d634ec1345d5bbb290d5d158ec71",
+          "name": "",
+          "productId": "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71-item",
+          "photoId": "2026-11-2-vp-import-5568d634ec1345d5bbb290d5d158ec71",
+          "code": "4671"
+        },
+        {
+          "id": "5017c04fb4ca4047b429fb5a709b121d",
+          "name": "",
+          "productId": "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d-item",
+          "photoId": "2026-11-2-vp-import-5017c04fb4ca4047b429fb5a709b121d",
+          "code": "4671"
+        },
+        {
+          "id": "21ee79564b6a4f378bd6c14341f9ebc8",
+          "name": "",
+          "productId": "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8-item",
+          "photoId": "2026-11-2-vp-import-21ee79564b6a4f378bd6c14341f9ebc8",
+          "code": "4671"
+        }
+      ],
+      "scene": {
+        "id": "2026-10-2-green-cubic-scene",
+        "nodes": [
+          {
+            "photoId": "2026-11-2-table-e1034db24ab312d1",
+            "role": "background"
+          }
+        ],
+        "floorY": 5.940393013100437,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 5.7,
+          "height": 6.452962073873918
+        }
+      }
+    },
+    {
+      "id": "2026-10-2-green-storage",
+      "arrangementName": "",
+      "usageItems": [
+        {
+          "id": "2acdb7eb36f04cd39c6c187e24cd53ff",
+          "name": "",
+          "productId": "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff-item",
+          "photoId": "2026-11-2-vp-import-2acdb7eb36f04cd39c6c187e24cd53ff",
+          "code": "4039"
+        },
+        {
+          "id": "e37f338d99c348e38f8a7c7a9690d78b",
+          "name": "",
+          "productId": "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b-item",
+          "photoId": "2026-11-2-vp-import-e37f338d99c348e38f8a7c7a9690d78b",
+          "code": "4039"
+        },
+        {
+          "id": "0834d1cfde6e42968251c4abe2bc3dc5",
+          "name": "",
+          "productId": "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5-item",
+          "photoId": "2026-11-2-vp-import-0834d1cfde6e42968251c4abe2bc3dc5",
+          "code": "4040"
+        },
+        {
+          "id": "ad307564221f42e5b0d5c0c9ba09a05c",
+          "name": "",
+          "productId": "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c-item",
+          "photoId": "2026-11-2-vp-import-ad307564221f42e5b0d5c0c9ba09a05c",
+          "code": "4040"
+        },
+        {
+          "id": "146bf936167a4ff1bee00aca1cc8815a",
+          "name": "",
+          "productId": "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a-item",
+          "photoId": "2026-11-2-vp-import-146bf936167a4ff1bee00aca1cc8815a",
+          "code": "4080"
+        },
+        {
+          "id": "756b731e50b445049594e02f5e187128",
+          "name": "",
+          "productId": "2026-11-2-vp-import-756b731e50b445049594e02f5e187128-item",
+          "photoId": "2026-11-2-vp-import-756b731e50b445049594e02f5e187128",
+          "code": "4080"
+        },
+        {
+          "id": "d832ed9fdca6420cb4c7593c2f5740ff",
+          "name": "",
+          "productId": "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff-item",
+          "photoId": "2026-11-2-vp-import-d832ed9fdca6420cb4c7593c2f5740ff",
+          "code": "1929"
+        },
+        {
+          "id": "6ce0e0251e384810b87433c6409df6cf",
+          "name": "",
+          "productId": "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf-item",
+          "photoId": "2026-11-2-vp-import-6ce0e0251e384810b87433c6409df6cf",
+          "code": "1929"
+        },
+        {
+          "id": "550a3315c0bc4c5dbf93e836c0286a62",
+          "name": "",
+          "productId": "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62-item",
+          "photoId": "2026-11-2-vp-import-550a3315c0bc4c5dbf93e836c0286a62",
+          "code": "1929"
+        },
+        {
+          "id": "3773422b61914859801e65cadc8c2fe8",
+          "name": "",
+          "productId": "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8-item",
+          "photoId": "2026-11-2-vp-import-3773422b61914859801e65cadc8c2fe8",
+          "code": "4671"
+        },
+        {
+          "id": "f4b84956b046445ea2a09d6e21e93959",
+          "name": "",
+          "productId": "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959-item",
+          "photoId": "2026-11-2-vp-import-f4b84956b046445ea2a09d6e21e93959",
+          "code": "4671"
+        },
+        {
+          "id": "d401cc68ff004f4689873ec11d465847",
+          "name": "",
+          "productId": "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847-item",
+          "photoId": "2026-11-2-vp-import-d401cc68ff004f4689873ec11d465847",
+          "code": "4671"
+        }
+      ],
+      "scene": {
+        "id": "2026-10-2-green-storage-scene",
+        "nodes": [
+          {
+            "photoId": "2026-11-2-table-42101568b73c0511",
+            "role": "background"
+          }
+        ],
+        "floorY": 4.826539360872955,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 5.7,
+          "height": 5.077864380358536
+        }
+      }
+    }
+  ],
+  "mnq": [
+    {
+      "id": "2026-11-2-mnq_a",
+      "label": "MNQ_A",
+      "outfitPhotoIds": [
+        "2026-11-2-outfit-83e66f27c9aba259",
+        "2026-11-2-outfit-3a9e46309c729aeb"
+      ],
+      "outfitAspectRatios": [
+        0.4527473189465743,
+        0.45289464029759063
+      ],
+      "groups": [],
+      "nativePanel": {
+        "width": 564,
+        "height": 620,
+        "images": [
+          {
+            "photoId": "2026-11-2-product-250fd88e8342ef6f",
+            "code": "1820",
+            "itemId": "52b117f9ca304e4184cccfbf6253e8f8",
+            "group": "UNISEX",
+            "x": 0.6218181818181818,
+            "y": 0.08203856749311292,
+            "width": 0.24181818181818182,
+            "height": 0.2199765395894428,
+            "z": 2,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-23acc5f31ebf0e1f",
+            "code": "3552",
+            "itemId": "1ecff5462ac74d5396c05b0b391dec9e",
+            "group": "UNISEX",
+            "x": 0.48818181818181805,
+            "y": 0.08479338842975209,
+            "width": 0.23606060606060608,
+            "height": 0.2147390029325513,
+            "z": 1,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-9de5cbe94153359b",
+            "code": "4035",
+            "itemId": "308ef566d0044fa59b1d30a4369d6194",
+            "group": "UNISEX",
+            "x": 0.08787878787878789,
+            "y": 0.2528374655647383,
+            "width": 0.19696969696969696,
+            "height": 0.17917888563049852,
+            "z": 3,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-3fd770ea34664ed9",
+            "code": "4584",
+            "itemId": "34b25ba4fb5f47d4813fd77f7de03e39",
+            "group": "UNISEX",
+            "x": 0.723939393939394,
+            "y": 0.18947658402203865,
+            "width": 0.24575757575757573,
+            "height": 0.22356011730205272,
+            "z": 4,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-bf5464f19d7365bb",
+            "code": "9592",
+            "itemId": "0c36f83295ea4e1abd4930a5e99c5af7",
+            "group": "UNISEX",
+            "x": 0.25515151515151524,
+            "y": 0.07369146005509647,
+            "width": 0.25090909090909075,
+            "height": 0.22824633431085026,
+            "z": 5,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-debb070f9301187f",
+            "code": "1820",
+            "itemId": "e5fdf215da1047ff8d4a20f4c8cbd231",
+            "group": "WOMAN'S",
+            "x": 0.6430303030303031,
+            "y": 0.5845936110825393,
+            "width": 0.2236363636363634,
+            "height": 0.20343695014662738,
+            "z": 7,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-21bbe626d9622bd1",
+            "code": "4577",
+            "itemId": "cecd7be4c29a471589f8e42ecbab5951",
+            "group": "WOMAN'S",
+            "x": 0.5003030303030307,
+            "y": 0.5653098645260657,
+            "width": 0.23606060606060575,
+            "height": 0.21473900293255102,
+            "z": 6,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-5e5f33521eb58767",
+            "code": "8129",
+            "itemId": "c5fafc05acd04d278b3e61aed21d6006",
+            "group": "WOMAN'S",
+            "x": 0.7542424242424243,
+            "y": 0.6562189554351563,
+            "width": 0.23969696969696974,
+            "height": 0.21804692082111438,
+            "z": 9,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-c1fa8580ab32d4fe",
+            "code": "9589",
+            "itemId": "d775160846024459844af0634c970178",
+            "group": "WOMAN'S",
+            "x": 0.2975757575757575,
+            "y": 0.5707368617712443,
+            "width": 0.253939393939394,
+            "height": 0.23100293255131973,
+            "z": 10,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-1baef3d32abb8a52",
+            "code": "4036",
+            "itemId": "07824161e9354cfda6f23c6d26533aec",
+            "group": "WOMAN'S",
+            "x": 0.06696969696969704,
+            "y": 0.6037947130109136,
+            "width": 0.18,
+            "height": 0.16374193548387095,
+            "z": 11,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-a5c7c99ab7bf22bb",
+            "code": "4037",
+            "itemId": "4b54fdd8933043d3b6b73816fd06bd28",
+            "group": "WOMAN'S",
+            "x": 0.19424242424242433,
+            "y": 0.789219497023016,
+            "width": 0.18,
+            "height": 0.16374193548387095,
+            "z": 12,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-d1435a832797cf65",
+            "code": "4045",
+            "itemId": "2788f7e597a04415b162ea95d211c205",
+            "group": "WOMAN'S",
+            "x": 0.05757575757575764,
+            "y": 0.7974839598329334,
+            "width": 0.18,
+            "height": 0.16374193548387095,
+            "z": 13,
+            "transparentBackground": true
+          }
+        ],
+        "labels": [
+          {
+            "code": "1820",
+            "itemId": "52b117f9ca304e4184cccfbf6253e8f8",
+            "x": 0.7427272727272727,
+            "y": 0.30201510708255574
+          },
+          {
+            "code": "3552",
+            "itemId": "1ecff5462ac74d5396c05b0b391dec9e",
+            "x": 0.6062121212121211,
+            "y": 0.29953239136230336
+          },
+          {
+            "code": "4035",
+            "itemId": "308ef566d0044fa59b1d30a4369d6194",
+            "x": 0.18636363636363637,
+            "y": 0.43201635119523685
+          },
+          {
+            "code": "4584",
+            "itemId": "34b25ba4fb5f47d4813fd77f7de03e39",
+            "x": 0.8468181818181819,
+            "y": 0.41303670132409137
+          },
+          {
+            "code": "9592",
+            "itemId": "0c36f83295ea4e1abd4930a5e99c5af7",
+            "x": 0.3806060606060606,
+            "y": 0.3019377943659467
+          },
+          {
+            "code": "1820",
+            "itemId": "e5fdf215da1047ff8d4a20f4c8cbd231",
+            "x": 0.7548484848484848,
+            "y": 0.7880305612291667
+          },
+          {
+            "code": "4577",
+            "itemId": "cecd7be4c29a471589f8e42ecbab5951",
+            "x": 0.6183333333333336,
+            "y": 0.7800488674586167
+          },
+          {
+            "code": "8129",
+            "itemId": "c5fafc05acd04d278b3e61aed21d6006",
+            "x": 0.8740909090909091,
+            "y": 0.8742658762562707
+          },
+          {
+            "code": "9589",
+            "itemId": "d775160846024459844af0634c970178",
+            "x": 0.4245454545454545,
+            "y": 0.801739794322564
+          },
+          {
+            "code": "4036",
+            "itemId": "07824161e9354cfda6f23c6d26533aec",
+            "x": 0.15696969696969704,
+            "y": 0.7675366484947845
+          },
+          {
+            "code": "4037",
+            "itemId": "4b54fdd8933043d3b6b73816fd06bd28",
+            "x": 0.2842424242424243,
+            "y": 0.9529614325068869
+          },
+          {
+            "code": "4045",
+            "itemId": "2788f7e597a04415b162ea95d211c205",
+            "x": 0.14757575757575764,
+            "y": 0.9612258953168044
+          }
+        ],
+        "headings": [
+          {
+            "text": "UNISEX",
+            "x": 0.012659109100724108,
+            "y": 0.013808483616967229,
+            "width": 0.3118867854284172,
+            "height": 0.0442993819320972
+          },
+          {
+            "text": "WOMAN’s",
+            "x": 0.012659109100724108,
+            "y": 0.5104472102277539,
+            "width": 0.3118867854284172,
+            "height": 0.0442993819320972
+          }
+        ],
+        "lines": [
+          {
+            "x": 0.014714729807710195,
+            "y": 0.5080646854627042,
+            "width": 0.9730273077567433
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-11-2-mnq_b",
+      "label": "MNQ_B",
+      "outfitPhotoIds": [
+        "2026-11-2-outfit-1caf31b12fef18a0",
+        "2026-11-2-outfit-f3dbb26153cdbe42"
+      ],
+      "outfitAspectRatios": [
+        0.45067249769254986,
+        0.44885897152475723
+      ],
+      "groups": [],
+      "nativePanel": {
+        "width": 564,
+        "height": 645,
+        "images": [
+          {
+            "photoId": "2026-11-2-product-686b3c43ce2c95d3",
+            "code": "3412",
+            "itemId": "7d4a3b88fdce4a419638cff296cb09b5",
+            "group": "UNISEX",
+            "x": 0.0931102753641983,
+            "y": 0.23721941829775695,
+            "width": 0.18,
+            "height": 0.1573953488372093,
+            "z": 1,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-6a8f36ae40bc8caf",
+            "code": "3549",
+            "itemId": "3e4e597210c3477eb39fe6f04b3029e2",
+            "group": "UNISEX",
+            "x": 0.48442527990316864,
+            "y": 0.06015875430786427,
+            "width": 0.23312108243634644,
+            "height": 0.20384541161875874,
+            "z": 2,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-dabac9584500be0c",
+            "code": "4588",
+            "itemId": "b59cd1286f3640159f497a07a503022e",
+            "group": "UNISEX",
+            "x": 0.6999999999999998,
+            "y": 0.11835543766578246,
+            "width": 0.2928673323823111,
+            "height": 0.3073063729555785,
+            "z": 5,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-59a462af2de956c1",
+            "code": "6148",
+            "itemId": "7aad13e6c8f54cbab3f1fcc3a284e68c",
+            "group": "UNISEX",
+            "x": 0.2793710284009856,
+            "y": 0.05047804890955637,
+            "width": 0.2609090909090909,
+            "height": 0.22814376321353066,
+            "z": 3,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-5d66cd59487e96be",
+            "code": "8570",
+            "itemId": "0c879d1f1d2740288ff04e20987b939d",
+            "group": "UNISEX",
+            "x": 0.6248484848484851,
+            "y": 0.0722811671087532,
+            "width": 0.21110015994466758,
+            "height": 0.18458990730045352,
+            "z": 4,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-e5170bc2d6fc5120",
+            "code": "1933",
+            "itemId": "d19235791b4243848b16f2c2441a3a8d",
+            "group": "WOMAN'S",
+            "x": 0.5742281589071887,
+            "y": 0.5513654359731319,
+            "width": 0.22605714779751862,
+            "height": 0.19766857574852792,
+            "z": 6,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-86de7c41286cddd8",
+            "code": "4581",
+            "itemId": "527937ceb1f742fbb40d4e488837c6f4",
+            "group": "WOMAN'S",
+            "x": 0.6532360696840009,
+            "y": 0.6404398322106549,
+            "width": 0.27829032118618424,
+            "height": 0.24334223433954713,
+            "z": 7,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-dd760db0971e36cc",
+            "code": "4660",
+            "itemId": "3810a8f671c6489a8b7d1ba17452b35a",
+            "group": "WOMAN'S",
+            "x": 0.10265853974841138,
+            "y": 0.5738093262474462,
+            "width": 0.18,
+            "height": 0.1573953488372093,
+            "z": 8,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-6ae70d54d28379a9",
+            "code": "9591",
+            "itemId": "639f5dc092b64b9f89852509d5477e44",
+            "group": "WOMAN'S",
+            "x": 0.36401634029308794,
+            "y": 0.5473072789783514,
+            "width": 0.2394073401634027,
+            "height": 0.20934223232892887,
+            "z": 9,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-280e474f27ddb867",
+            "code": "4039",
+            "itemId": "c4b755fdac5b4e7a9820f474b1f278d1",
+            "group": "WOMAN'S",
+            "x": 0.10897073444862312,
+            "y": 0.7692731203431085,
+            "width": 0.18,
+            "height": 0.1573953488372093,
+            "z": 10,
+            "transparentBackground": true
+          }
+        ],
+        "labels": [
+          {
+            "code": "3412",
+            "itemId": "7d4a3b88fdce4a419638cff296cb09b5",
+            "x": 0.1831102753641983,
+            "y": 0.39461476713496624
+          },
+          {
+            "code": "3549",
+            "itemId": "3e4e597210c3477eb39fe6f04b3029e2",
+            "x": 0.6009858211213419,
+            "y": 0.264004165926623
+          },
+          {
+            "code": "4588",
+            "itemId": "b59cd1286f3640159f497a07a503022e",
+            "x": 0.8464336661911553,
+            "y": 0.425661810621361
+          },
+          {
+            "code": "6148",
+            "itemId": "7aad13e6c8f54cbab3f1fcc3a284e68c",
+            "x": 0.4098255738555311,
+            "y": 0.278621812123087
+          },
+          {
+            "code": "8570",
+            "itemId": "0c879d1f1d2740288ff04e20987b939d",
+            "x": 0.7303985648208189,
+            "y": 0.2568710744092067
+          },
+          {
+            "code": "1933",
+            "itemId": "d19235791b4243848b16f2c2441a3a8d",
+            "x": 0.687256732805948,
+            "y": 0.7490340117216598
+          },
+          {
+            "code": "4581",
+            "itemId": "527937ceb1f742fbb40d4e488837c6f4",
+            "x": 0.7923812302770931,
+            "y": 0.8837820665502021
+          },
+          {
+            "code": "4660",
+            "itemId": "3810a8f671c6489a8b7d1ba17452b35a",
+            "x": 0.19265853974841138,
+            "y": 0.7312046750846555
+          },
+          {
+            "code": "9591",
+            "itemId": "639f5dc092b64b9f89852509d5477e44",
+            "x": 0.4837200103747893,
+            "y": 0.7566495113072803
+          },
+          {
+            "code": "4039",
+            "itemId": "c4b755fdac5b4e7a9820f474b1f278d1",
+            "x": 0.19897073444862312,
+            "y": 0.9266684691803178
+          }
+        ],
+        "headings": [
+          {
+            "text": "UNISEX",
+            "x": 0.012659109100724108,
+            "y": 0.013273271073673926,
+            "width": 0.3118867854284172,
+            "height": 0.04258235162465157
+          },
+          {
+            "text": "WOMAN’s",
+            "x": 0.012659109100724108,
+            "y": 0.4906624346375308,
+            "width": 0.3118867854284172,
+            "height": 0.04258235162465157
+          }
+        ],
+        "lines": [
+          {
+            "x": 0.014714729807710195,
+            "y": 0.4883722557936072,
+            "width": 0.9730273077567433
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-11-2-mnq_c",
+      "label": "MNQ_C",
+      "outfitPhotoIds": [
+        "2026-11-2-outfit-35574c4a05e61c4b",
+        "2026-11-2-outfit-37341d11db50d3b4"
+      ],
+      "outfitAspectRatios": [
+        0.46960496154983733,
+        0.46781807413600895
+      ],
+      "groups": [],
+      "nativePanel": {
+        "width": 564,
+        "height": 676,
+        "images": [
+          {
+            "photoId": "2026-11-2-product-7841c929d14d0331",
+            "code": "1819",
+            "itemId": "b50bdec9449240b2a0476f4607e1bffa",
+            "group": "UNISEX",
+            "x": 0.5449712531880865,
+            "y": 0.043621933621933645,
+            "width": 0.2510344529460079,
+            "height": 0.20944294594903617,
+            "z": 1,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-4fd7f99432669131",
+            "code": "4588",
+            "itemId": "bed5ec564663491ea83b44d70d1488a1",
+            "group": "UNISEX",
+            "x": 0.6462719923918211,
+            "y": 0.1637157287157287,
+            "width": 0.27669519733713765,
+            "height": 0.23085220606234563,
+            "z": 2,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-0bb4f205f8f9eb28",
+            "code": "9592",
+            "itemId": "86b82cd76b994690a48757cb92f7d76a",
+            "group": "UNISEX",
+            "x": 0.3830242510699001,
+            "y": 0.03857142857142856,
+            "width": 0.25606276747503565,
+            "height": 0.21363816694662735,
+            "z": 3,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-1f962e7da823cbcb",
+            "code": "4036",
+            "itemId": "bb37b3cb888d42bea9e018dbc76abdb3",
+            "group": "UNISEX",
+            "x": 0.13874508278217274,
+            "y": 0.09156565656565663,
+            "width": 0.18,
+            "height": 0.1501775147928994,
+            "z": 4,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-27d995ad08893103",
+            "code": "1928",
+            "itemId": "22d768ca95ce49389b4dab3c86e34c99",
+            "group": "WOMAN'S",
+            "x": 0.5194708857476331,
+            "y": 0.5140006419988248,
+            "width": 0.23944494877447808,
+            "height": 0.19977359631480127,
+            "z": 5,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-56f640b045cc5c8a",
+            "code": "4037",
+            "itemId": "c73e5b25b52c48dfa8b5b6d8d862cb47",
+            "group": "WOMAN'S",
+            "x": 0.25126918255306274,
+            "y": 0.7457827487809318,
+            "width": 0.18,
+            "height": 0.1501775147928994,
+            "z": 6,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-808ecabb726f525c",
+            "code": "4048",
+            "itemId": "3b6f5e1323b74b1581fddf5ad485cddb",
+            "group": "WOMAN'S",
+            "x": 0.10480266286257717,
+            "y": 0.742067020065203,
+            "width": 0.18,
+            "height": 0.1501775147928994,
+            "z": 7,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-9ee1de9e2cdf1396",
+            "code": "8126",
+            "itemId": "0a6763dd5e184dc4923db93030768e69",
+            "group": "WOMAN'S",
+            "x": 0.6228413954091552,
+            "y": 0.6131348411330241,
+            "width": 0.26018285566074484,
+            "height": 0.21707563697139068,
+            "z": 8,
+            "transparentBackground": true
+          },
+          {
+            "photoId": "2026-11-2-product-f6182b3ddb707903",
+            "code": "8180",
+            "itemId": "f387094345dc42dbafb6d3717573c26c",
+            "group": "WOMAN'S",
+            "x": 0.3747252842259975,
+            "y": 0.508077121075304,
+            "width": 0.24296373146587125,
+            "height": 0.20270938542418843,
+            "z": 9,
+            "transparentBackground": true
+          }
+        ],
+        "labels": [
+          {
+            "code": "1819",
+            "itemId": "b50bdec9449240b2a0476f4607e1bffa",
+            "x": 0.6704884796610904,
+            "y": 0.2530648795709698
+          },
+          {
+            "code": "4588",
+            "itemId": "bed5ec564663491ea83b44d70d1488a1",
+            "x": 0.7846195910603899,
+            "y": 0.39456793477807434
+          },
+          {
+            "code": "9592",
+            "itemId": "86b82cd76b994690a48757cb92f7d76a",
+            "x": 0.511055634807418,
+            "y": 0.2522095955180559
+          },
+          {
+            "code": "4036",
+            "itemId": "bb37b3cb888d42bea9e018dbc76abdb3",
+            "x": 0.22874508278217273,
+            "y": 0.24174317135855602
+          },
+          {
+            "code": "1928",
+            "itemId": "22d768ca95ce49389b4dab3c86e34c99",
+            "x": 0.6391933601348722,
+            "y": 0.7137742383136261
+          },
+          {
+            "code": "4037",
+            "itemId": "c73e5b25b52c48dfa8b5b6d8d862cb47",
+            "x": 0.3412691825530627,
+            "y": 0.8959602635738312
+          },
+          {
+            "code": "4048",
+            "itemId": "3b6f5e1323b74b1581fddf5ad485cddb",
+            "x": 0.19480266286257716,
+            "y": 0.8922445348581024
+          },
+          {
+            "code": "8126",
+            "itemId": "0a6763dd5e184dc4923db93030768e69",
+            "x": 0.7529328232395276,
+            "y": 0.8302104781044147
+          },
+          {
+            "code": "8180",
+            "itemId": "f387094345dc42dbafb6d3717573c26c",
+            "x": 0.4962071499589331,
+            "y": 0.7107865064994925
+          }
+        ],
+        "headings": [
+          {
+            "text": "UNISEX",
+            "x": 0.012659109100724108,
+            "y": 0.02006103526999953,
+            "width": 0.3118867854284172,
+            "height": 0.04062961064778146
+          },
+          {
+            "text": "WOMAN’s",
+            "x": 0.012659109100724108,
+            "y": 0.475558092220721,
+            "width": 0.3118867854284172,
+            "height": 0.04062961064778146
+          }
+        ],
+        "lines": [
+          {
+            "x": 0.014714729807710195,
+            "y": 0.47337293637111927,
+            "width": 0.9730273077567433
+          }
+        ]
+      }
+    }
+  ],
+  "keyNotesHTML": {
+    "width": 927,
+    "height": 592,
+    "textboxes": [
+      {
+        "x": -17.056205576964288,
+        "y": 27.747459323485373,
+        "width": 948.1124111539285,
+        "height": 112.25348399700277,
+        "border": null,
+        "paddingX": 10.10616570327553,
+        "paddingY": 5.053082851637765,
+        "paragraphs": [
+          {
+            "fontSize": 19.650877756369088,
+            "lineHeight": 23.581053307642904,
+            "align": "center",
+            "spaceAfter": 0,
+            "runs": [
+              {
+                "size": 19.650877756369088,
+                "weight": 700,
+                "color": "#000",
+                "text": " · VM"
+              },
+              {
+                "weight": 700,
+                "text": "D팀 담당업무"
+              },
+              {
+                "size": 19.650877756369088,
+                "weight": 700,
+                "color": "#000",
+                "text": "·"
+              }
+            ]
+          },
+          {
+            "fontSize": 19.650877756369088,
+            "lineHeight": 23.581053307642904,
+            "align": "center",
+            "spaceAfter": 0,
+            "runs": []
+          },
+          {
+            "fontSize": 16.843609505459217,
+            "lineHeight": 25.265414258188827,
+            "align": "center",
+            "spaceAfter": 0,
+            "runs": [
+              {
+                "text": "업무 문의 시 아래 담당자를 참고 부탁드립니다."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "x": 44.0,
+        "y": 148.0,
+        "width": 826.0,
+        "height": 416.6984101370156,
+        "border": "#a6a6a6",
+        "paddingX": 10.10616570327553,
+        "paddingY": 5.053082851637765,
+        "paragraphs": [
+          {
+            "fontSize": 16.843609505459217,
+            "lineHeight": 20.21233140655106,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 16.0,
+                "weight": 700,
+                "text": "송 채 희 책임"
+              }
+            ]
+          },
+          {
+            "fontSize": 16.843609505459217,
+            "lineHeight": 20.21233140655106,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "text": "02-3433-6552 / 010-8370-1044"
+              }
+            ]
+          },
+          {
+            "fontSize": 16.843609505459217,
+            "lineHeight": 20.21233140655106,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 16.843609505459217,
+            "lineHeight": 20.21233140655106,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "color": "#1E62C8",
+                "weight": 700,
+                "text": "신규 S.I / 매장 OPEN 일괄 / VP&POP-UP / 신규 소도구 일괄 개발(옷걸이,마네킨 등)"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 16.0,
+                "weight": 700,
+                "text": "안 성 민 책임"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "text": "02-3433-6542 / 010-4818-3412"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "color": "#1E62C8",
+                "weight": 700,
+                "text": "매장 관련 AS / 매장 폐점 일괄 /  행사 / 기존 소도구 일괄 관리(옷걸이,마네킨 등)"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 16.0,
+                "weight": 700,
+                "text": "곽 온 선임"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "text": "02-3433-6408 / 010-4144-6105"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          },
+          {
+            "fontSize": 15.439975380004281,
+            "lineHeight": 18.527970456005136,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": [
+              {
+                "size": 14.0,
+                "color": "#1E62C8",
+                "weight": 700,
+                "text": "매장 내 DISPLAY 일괄 / 시즌 비주얼 교체 / POP / VM 라운딩 관리"
+              }
+            ]
+          },
+          {
+            "fontSize": 14.036341254549347,
+            "lineHeight": 16.843609505459217,
+            "align": "center",
+            "spaceAfter": 0,
+            "lineRatio": 1.2,
+            "runs": []
+          }
+        ]
+      }
+    ],
+    "flow": true
+  }
+}
