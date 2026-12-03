@@ -77,6 +77,7 @@
     const month = period.slice(0, 7);
     options(element('month'), [...new Set(editions.map(id => id.slice(0, 7)))], month,
       value => value.slice(0, 4) + '년 ' + Number(value.slice(5)) + '월');
+    element('round').closest('label').hidden = month >= '2026-12';
     options(element('round'), editions.filter(id => id.startsWith(month + '-')), period,
       value => value.split('-')[2] + '차');
   }
@@ -277,6 +278,9 @@
         && row.photo_count >= 0 && typeof row.submission_status === 'string')
         || !data.collected_at || !Number.isFinite(Date.parse(data.collected_at))) {
         throw Error('매장 집계 응답 형식을 확인할 수 없습니다. 잠시 후 새로고침해주세요.');
+      }
+      if (/^https:\/\/drive\.google\.com\/drive\/folders\/[A-Za-z0-9_-]+$/.test(data.store_folder_url || '')) {
+        document.querySelector('.drive-shortcut').href = data.store_folder_url;
       }
       rows = data.stores;
       activePeriod = data.period;
