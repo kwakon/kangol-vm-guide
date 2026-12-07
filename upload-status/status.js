@@ -7,6 +7,7 @@
   let rows = [];
   let activePeriod;
   const historyReports = new Map();
+  let historyQueue = Promise.resolve();
   let endpoint;
   let loading = false;
   const requested = new URL(location.href).searchParams.get('period') || '';
@@ -84,19 +85,31 @@
 
   function historyReport(period) {
     const cached = historyReports.get(period);
-    if (cached && cached.expires > Date.now()) return cached.report;
-    const report = query(period).then(data => {
+    if (cached && (cached.pending || cached.expires > Date.now())) return cached.report;
+    const entry = {pending: true, expires: 0};
+    const report = historyQueue.then(async () => {
+      let data;
+      for (let attempt = 0; attempt < 4; attempt++) {
+        data = await query(period);
+        if (data.error !== 'busy') break;
+        if (attempt < 3) await new Promise(resolve => setTimeout(resolve, 2000 * (attempt + 1)));
+      }
       if (data.error || data.period !== period || !Array.isArray(data.stores)
           || !data.stores.every(row => typeof row?.name === 'string'
             && Number.isSafeInteger(row.photo_count) && row.photo_count >= 0)) {
-        throw Error('과거 집계 응답을 확인할 수 없습니다.');
+        throw Error('과거 집계 응답 오류: ' + (data.error || 'invalid_response') + ' (' + period + ')');
       }
+      entry.pending = false;
+      entry.expires = Date.now() + 60000;
       return data.stores;
     }).catch(error => {
       if (historyReports.get(period)?.report === report) historyReports.delete(period);
+      console.warn('[업로드 현황] 과거 차수 조회 실패:', period, error.message);
       throw error;
     });
-    historyReports.set(period, {report, expires: Date.now() + 60000});
+    entry.report = report;
+    historyReports.set(period, entry);
+    historyQueue = report.catch(() => {});
     return report;
   }
 
@@ -145,7 +158,8 @@
       bar.value = rate;
       bar.hidden = false;
       result.replaceChildren(rate + '%', count);
-    } catch (_) {
+    } catch (error) {
+      console.warn('[업로드 현황] 누적 제출률 조회 실패:', prefix, store.name, error.message);
       result.textContent = '조회 실패 · 다시 열어주세요';
     }
   }
