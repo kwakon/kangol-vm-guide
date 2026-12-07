@@ -29,7 +29,7 @@
     if (period) url.searchParams.set('period', period);
     try {
       const response = await fetch(url, {
-        credentials: 'omit', cache: 'no-store', signal: AbortSignal.timeout(15000)
+        credentials: 'omit', cache: 'no-store', signal: AbortSignal.timeout(60000)
       });
       if (!response.ok) throw Error('HTTP ' + response.status);
       if (!response.headers.get('content-type')?.includes('application/json')) {
@@ -57,7 +57,7 @@
         if (error) reject(error);
         else resolve(data);
       };
-      const timer = setTimeout(() => finish(Error('집계 응답 시간이 초과되었습니다. 잠시 후 새로고침해주세요.')), 15000);
+      const timer = setTimeout(() => finish(Error('집계 응답 시간이 초과되었습니다. 잠시 후 새로고침해주세요.')), 60000);
       window[callback] = data => finish(null, data);
       script.onerror = () => finish(Error('집계 요청을 불러오지 못했습니다. 잠시 후 새로고침해주세요.'));
       script.onload = () => {
