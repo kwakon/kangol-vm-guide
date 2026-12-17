@@ -10,7 +10,7 @@
     "assets/editions/2026-11-2/editor-app.js": "e2ff876f6b67725b6c53",
     "assets/editions/2026-11-2/editor-boot.js": "9d834b765af9cb0c3ebf",
     "assets/editions/2026-12-1/edition.css": "630d8fddbee685e7dd6f",
-    "assets/editions/2026-12-1/editor-app.js": "5a583a8733ff8968e1a7",
+    "assets/editions/2026-12-1/editor-app.js": "d02768766cb48258fb74",
     "assets/editions/2026-12-1/editor-boot.js": "1a4dae2357edf5cce030",
     "boot.js": "c2746550b2acc0c8c572",
     "core.js": "d90917738fbb9e0cbab7",
@@ -60,5 +60,5 @@
     "vmd-contact/runtime.js": "9ade0e64baf5c326eab7",
     "vmd-contact/style.css": "1e98b52c87998783aeee"
   },
-  "version": "84d8d9fde0818bafe296"
+  "version": "9291f678238b7929fe52"
 }
