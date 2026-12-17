@@ -17,7 +17,7 @@
   const f=display.frame||photo.frame,r=(f.rotation||0)*Math.PI/180,w=Math.abs(f.width*Math.cos(r))+Math.abs(f.height*Math.sin(r)),h=Math.abs(f.height*Math.cos(r))+Math.abs(f.width*Math.sin(r));
   const svg=svgNode('svg',{viewBox:`0 0 ${w} ${h}`,preserveAspectRatio:'xMidYMid meet','aria-hidden':'true'});const clipId='crop-'+photo.id+'-'+Math.random().toString(36).slice(2,8);
   const defs=svgNode('defs'),clip=svgNode('clipPath',{id:clipId});clip.append(svgNode('rect',{width:f.width,height:f.height}));defs.append(clip);svg.append(defs);
-  const crop=display.crop||photo.webCrop||photo.crop||{l:0,t:0,r:0,b:0},vw=Math.max(.001,1-crop.l-crop.r),vh=Math.max(.001,1-crop.t-crop.b);
+  const crop={l:0,t:0,r:0,b:0,...(display.crop||photo.webCrop||photo.crop||{})},vw=Math.max(.001,1-crop.l-crop.r),vh=Math.max(.001,1-crop.t-crop.b);
   const transform=svgNode('g',{transform:`translate(${w/2} ${h/2}) rotate(${f.rotation||0}) scale(${f.flipH?-1:1} ${f.flipV?-1:1}) translate(${-f.width/2} ${-f.height/2})`});const group=svgNode('g',{'clip-path':`url(#${clipId})`});
   const image=svgNode('image',{x:-crop.l*f.width/vw,y:-crop.t*f.height/vh,width:f.width/vw,height:f.height/vh,preserveAspectRatio:'none',opacity:photo.opacity??1,'data-src':photo.asset});group.append(image);transform.append(group);svg.append(transform);photoObserver.observe(svg);return {svg,width:w,height:h};
  }
