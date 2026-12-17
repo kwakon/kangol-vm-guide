@@ -28,6 +28,13 @@
       "releasedOn": "2026-11-27",
       "tabLabel": "NOV. 02",
       "published": true
+    },
+    {
+      "id": "2026-12-1",
+      "season": "2026 AW",
+      "releasedOn": "2026-12-17",
+      "tabLabel": "DEC.00",
+      "published": true
     }
   ]
 }

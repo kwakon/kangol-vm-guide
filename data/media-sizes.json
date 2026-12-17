@@ -1666,5 +1666,493 @@
   "assets/editions/2026-11-2/vp-import/d401cc68ff004f4689873ec11d465847.png": {
     "width": 1500,
     "height": 1500
+  },
+  "assets/editions/2026-12-1/product/6bcb5de0943f1d5b.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/a7479b54cfb4b006.png": {
+    "width": 609,
+    "height": 713
+  },
+  "assets/editions/2026-12-1/product/1c0226b9e3e6496d.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/a48ae6dc43fc6322.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/c48cf3a2bcf0d0c6.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/1cc23c1ce42d8e6c.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/56f640b045cc5c8a.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/c5ecb09de5c1e66f.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/67dea3abd6c18d95.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/5b820573b7703d31.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e2998c8257626154.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/21da737121f39fee.png": {
+    "width": 2000,
+    "height": 2000
+  },
+  "assets/editions/2026-12-1/product/39600f31205d5ae8.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/c76747c4a756e4c9.png": {
+    "width": 492,
+    "height": 488
+  },
+  "assets/editions/2026-12-1/product/fa1fd5ac8f3d2107.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/6e24e08cd5972697.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/1cdab69eea226c50.png": {
+    "width": 1500,
+    "height": 1980
+  },
+  "assets/editions/2026-12-1/product/b2d723b51959f8a0.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/dbd5bde4aac40a80.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/88cb0cc62e371467.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/9408dc7e0b4422ab.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ab963e380bcedce8.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ad75d48007f2e716.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ea20946e4733bc6d.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/f44e999f795a0d6c.png": {
+    "width": 409,
+    "height": 678
+  },
+  "assets/editions/2026-12-1/product/1d14af77d24e04a4.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/02dd01a1db104826.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/d0184cc011fe9a04.png": {
+    "width": 308,
+    "height": 276
+  },
+  "assets/editions/2026-12-1/product/e70e2dfb40efc36e.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/a5c7c99ab7bf22bb.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/48dfca3e85d35e6c.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/fc4b5998354d752b.png": {
+    "width": 2000,
+    "height": 2000
+  },
+  "assets/editions/2026-12-1/product/a00c8ae8173d8ccd.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/0647a8ce732da089.png": {
+    "width": 2000,
+    "height": 2000
+  },
+  "assets/editions/2026-12-1/pop/3deb429b1e339075.png": {
+    "width": 595,
+    "height": 841
+  },
+  "assets/editions/2026-12-1/pop/4079c1c7fb1a9960.png": {
+    "width": 477,
+    "height": 671
+  },
+  "assets/editions/2026-12-1/product/9b2939e08b354749.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ed99a951139c49ff.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ebdf1550c277304c.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/0cb7fcf923e850c2.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/20cdfb001574d931.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/1ebb78c7ceae776f.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/2954ae58b4aafe00.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/4c0017ec02b96bab.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e7b59e230b399ec1.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/c90bd94bc48cce09.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/1bbfda9113eab9c2.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/01bf13cb57b5d852.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e8559a5a602fbf57.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e09f11f4e421be6a.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/panorama/e8ab4f7f71e9db73.jpg": {
+    "width": 3028,
+    "height": 2288
+  },
+  "assets/editions/2026-12-1/panorama/1a1a74689a62c233.jpg": {
+    "width": 3012,
+    "height": 2266
+  },
+  "assets/editions/2026-12-1/panorama/22ee53e7923245b8.jpg": {
+    "width": 3028,
+    "height": 2288
+  },
+  "assets/editions/2026-12-1/panorama/0126776bb031da05.jpg": {
+    "width": 3012,
+    "height": 2266
+  },
+  "assets/editions/2026-12-1/panorama/827d0a589371827d.jpg": {
+    "width": 3000,
+    "height": 2250
+  },
+  "assets/editions/2026-12-1/panorama/f185e1a69b093979.jpg": {
+    "width": 3012,
+    "height": 2266
+  },
+  "assets/editions/2026-12-1/panorama/8b8d1b2704c88482.jpg": {
+    "width": 3028,
+    "height": 2288
+  },
+  "assets/editions/2026-12-1/outfit/896a23f749b3d746.jpg": {
+    "width": 1358,
+    "height": 3000
+  },
+  "assets/editions/2026-12-1/outfit/4b41a4f7f4657541.jpg": {
+    "width": 1414,
+    "height": 3122
+  },
+  "assets/editions/2026-12-1/adjusted/ea893ba7208ed0e4.png": {
+    "width": 1358,
+    "height": 3000
+  },
+  "assets/editions/2026-12-1/adjusted/10895e1d1e9706a0.png": {
+    "width": 1414,
+    "height": 3122
+  },
+  "assets/editions/2026-12-1/outfit/9b20d4e6c4b16ec6.jpg": {
+    "width": 1473,
+    "height": 3268
+  },
+  "assets/editions/2026-12-1/adjusted/c5245947f2d04466.png": {
+    "width": 1473,
+    "height": 3268
+  },
+  "assets/editions/2026-12-1/outfit/e29bce0235cf71eb.jpg": {
+    "width": 1436,
+    "height": 3199
+  },
+  "assets/editions/2026-12-1/adjusted/94aefefd54054580.png": {
+    "width": 1436,
+    "height": 3199
+  },
+  "assets/editions/2026-12-1/outfit/193ff328f01b145f.jpg": {
+    "width": 1477,
+    "height": 3145
+  },
+  "assets/editions/2026-12-1/outfit/1ddd7d0474c81005.jpg": {
+    "width": 391,
+    "height": 833
+  },
+  "assets/editions/2026-12-1/outfit/91ec824cb6b19ccd.jpg": {
+    "width": 402,
+    "height": 859
+  },
+  "assets/editions/2026-12-1/outfit/cf332c6e5bf86133.jpg": {
+    "width": 1474,
+    "height": 3271
+  },
+  "assets/editions/2026-12-1/outfit/686e62acfc0bcb6b.jpg": {
+    "width": 1436,
+    "height": 3199
+  },
+  "assets/editions/2026-12-1/product/c17097d976188f67.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/d1fb6baf246536ca.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/649f5d09371f2fee.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/unisex/d642e5564ed12239.jpg": {
+    "width": 2278,
+    "height": 3020
+  },
+  "assets/editions/2026-12-1/unisex/7bedf7ead9be30ef.jpg": {
+    "width": 2250,
+    "height": 3000
+  },
+  "assets/editions/2026-12-1/unisex/776a01aa845532fb.jpg": {
+    "width": 2288,
+    "height": 3028
+  },
+  "assets/editions/2026-12-1/unisex/40b06f618f5181b9.jpg": {
+    "width": 2282,
+    "height": 3024
+  },
+  "assets/editions/2026-12-1/unisex/81102b9b04dbc6c3.jpg": {
+    "width": 2278,
+    "height": 3020
+  },
+  "assets/editions/2026-12-1/woman/d8fd71a04308f132.jpg": {
+    "width": 2272,
+    "height": 3016
+  },
+  "assets/editions/2026-12-1/woman/0809b50081092129.jpg": {
+    "width": 2284,
+    "height": 3026
+  },
+  "assets/editions/2026-12-1/bag/5bf457cd1c93a53a.jpg": {
+    "width": 3000,
+    "height": 2250
+  },
+  "assets/editions/2026-12-1/headwear/702a349c32a4385e.jpg": {
+    "width": 3000,
+    "height": 2250
+  },
+  "assets/editions/2026-12-1/headwear/756c4edaa5626df5.jpg": {
+    "width": 3000,
+    "height": 2250
+  },
+  "assets/editions/2026-12-1/table/17a025a1fc3faa5c.png": {
+    "width": 1189,
+    "height": 1347
+  },
+  "assets/editions/2026-12-1/product/c80e2dd6accd0189.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/9765a6c582fcfc1e.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/31481aa7bcc075d5.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/96c30bf5c7f7953a.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e27d7555419648b1.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/54b0e63ad7823a6d.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/1dbe8d1b4a3f92fa.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/cfa2b367cea2c1be.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/table/4eae559586f2ed39.png": {
+    "width": 1277,
+    "height": 1446
+  },
+  "assets/editions/2026-12-1/product/f22969402251eb07.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/40673f65888b9640.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/8bafcd34445b1aca.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/45a4aa0ff2a4b3a5.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/cce68093a04cfcfb.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/8ac4ad45c40ab131.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/37278f669d95d207.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/table/b48d130c7e26592e.png": {
+    "width": 1333,
+    "height": 1188
+  },
+  "assets/editions/2026-12-1/table/f91b72732c800642.png": {
+    "width": 1361,
+    "height": 1212
+  },
+  "assets/editions/2026-12-1/product/f43a874e6c0755e9.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/cf4ce07eaed20d3a.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/28590c83979f9b4c.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/f32d7eeab622b472.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/a9fb2d7b100c3a6d.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/875e51a348515f34.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/90d19b79cc42ffd8.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/2b81cd0b36bacc91.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/2f568a463468d8af.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/53c02316a86e3c53.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/505ae394b69f81e4.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/11341ae38f795738.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/505e7fde0884e312.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e61ee2d4930347c2.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/298d7cb5cf155e8a.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/e8d0989d06a59815.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/0b48792e8168541e.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/ce6e0e150c5a8b1e.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/7a9b4f68c46e1c09.png": {
+    "width": 1500,
+    "height": 1500
+  },
+  "assets/editions/2026-12-1/product/95f8fb30c0d7cac6.png": {
+    "width": 1500,
+    "height": 1500
   }
 }

@@ -38,3 +38,15 @@ body.show-user-guide .guide-tools h1,.ug-page,.ug-page button,.ug-zoom{font-fami
  .ug-steps-landscape .ug-image-open{height:105px}
  .ug-steps-landscape .ug-step-image{max-height:105px}
 }
+
+/* Optional USER GUIDE free canvas; legacy pages and all other categories are untouched. */
+.ug-free-page{width:100%;max-width:none}
+.ug-canvas-viewport{position:relative;width:100%;margin:0 0 24px;overflow:visible;background:#fff}
+.ug-object-canvas{position:absolute;left:0;top:0;transform-origin:top left;font-family:Pretendard,sans-serif;font-weight:400;background:#fff}
+.ug-canvas-object{position:absolute;overflow:visible;line-height:1.5}
+.ug-canvas-text,.ug-canvas-text *{font-family:inherit;box-sizing:border-box}
+.ug-canvas-text{overflow-wrap:anywhere;white-space:pre-wrap}
+.ug-canvas-link{display:block;width:100%;height:100%;color:inherit;text-decoration:inherit}
+.ug-canvas-view-zoom{display:none}
+body.show-user-guide:has(.ug-free-page) #category-title{display:none}
+@media(max-width:850px){.ug-canvas-view-zoom{display:block;margin:8px 0;padding:5px 0;border:0;background:transparent;color:#666;font:12px Pretendard,sans-serif;text-decoration:underline;text-underline-offset:3px}.ug-canvas-viewport{margin-bottom:16px}}
